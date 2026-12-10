@@ -1,0 +1,310 @@
+python3 sim.py --data elliptic --policy random --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 5 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 5 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 6 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 6 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 7 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 7 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 8 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 8 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy random --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy div --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 9 --tag main --name elliptic_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 9 --tag main --name elliptic_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 5 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 5 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 6 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 6 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 7 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 7 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 8 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 8 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data hi --policy random --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy div --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 9 --tag main --name hi_paxOwn --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 9 --tag main --name hi_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 0 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 0 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 1 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 1 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 2 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 2 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 3 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 3 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 4 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 4 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 5 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 5 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 6 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 6 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 7 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 7 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 8 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 8 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data li --policy random --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy div --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 9 --tag main --name li_paxOwn --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data li --policy pax --seed 9 --tag main --name li_paxTr --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 0 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 0 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 1 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 1 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 2 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 2 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 3 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 3 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 4 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 4 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 5 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 5 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 6 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 6 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 7 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 7 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 8 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 8 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 9 --tag main > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 9 --tag main --name paysim_paxOwn --prm '{"eps": 0.1, "lam": 0.25, "gamma": 1, "xpool": 10}' > /dev/null 2>&1

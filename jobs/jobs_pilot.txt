@@ -1,0 +1,24 @@
+python3 sim.py --data paysim --policy random --seed 0 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 0 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 0 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 0 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 0 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 0 --tag pilot --prm '{"eps":0.1,"lam":0,"gamma":1,"xpool":10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 0 --tag pilot --name paysim_paxG --prm '{"eps":0.1,"lam":0.25,"gamma":1,"xpool":3}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 1 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 1 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 1 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 1 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 1 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 1 --tag pilot --prm '{"eps":0.1,"lam":0,"gamma":1,"xpool":10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 1 --tag pilot --name paysim_paxG --prm '{"eps":0.1,"lam":0.25,"gamma":1,"xpool":3}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 2 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 2 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 2 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 2 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 2 --tag pilot > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 2 --tag pilot --prm '{"eps":0.1,"lam":0,"gamma":1,"xpool":10}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy pax --seed 2 --tag pilot --name paysim_paxG --prm '{"eps":0.1,"lam":0.25,"gamma":1,"xpool":3}' > /dev/null 2>&1

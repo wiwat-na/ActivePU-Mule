@@ -1,0 +1,31 @@
+pol          risk   riskC
+set                      
+D0          577.8  1156.8
+D1          570.0  1116.2
+D7          447.2   655.4
+beta0.0     576.4  1085.8
+beta0.3     468.6   679.0
+default     538.8   957.4
+kappa0.25   387.2   575.2
+kappa1.0    695.2  1392.0
+kappa2.0   1024.8  1896.2
+pol         risk  riskC
+set                    
+D0         0.187  0.315
+D1         0.193  0.314
+D7         0.180  0.295
+beta0.0    0.183  0.320
+beta0.3    0.190  0.290
+default    0.183  0.311
+kappa0.25  0.183  0.281
+kappa1.0   0.179  0.323
+kappa2.0   0.192  0.332
+D0 riskC/risk = 2.00 p=0.0000
+D1 riskC/risk = 1.96 p=0.0000
+D7 riskC/risk = 1.47 p=0.0001
+beta0.0 riskC/risk = 1.88 p=0.0001
+beta0.3 riskC/risk = 1.45 p=0.0003
+default riskC/risk = 1.78 p=0.0001
+kappa0.25 riskC/risk = 1.49 p=0.0000
+kappa1.0 riskC/risk = 2.00 p=0.0000
+kappa2.0 riskC/risk = 1.85 p=0.0000

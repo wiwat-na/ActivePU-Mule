@@ -1,0 +1,40 @@
+python3 sim.py --data hi --policy risk --seed 0 --tag mech --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag mech --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag mech --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag mech --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag mech --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag mech --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag mech --name hi_riskC_D0 --cfg '{"use_cleared": true, "D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag mech --name hi_riskC_D1 --cfg '{"use_cleared": true, "D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag mech --name hi_riskC_D7 --cfg '{"use_cleared": true, "D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag mech --name hi_riskC_beta0.0 --cfg '{"use_cleared": true, "beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag mech --name hi_riskC_beta0.3 --cfg '{"use_cleared": true, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech --name hi_riskC_D0 --cfg '{"use_cleared": true, "D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech --name hi_riskC_D1 --cfg '{"use_cleared": true, "D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech --name hi_riskC_D7 --cfg '{"use_cleared": true, "D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech --name hi_riskC_beta0.0 --cfg '{"use_cleared": true, "beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech --name hi_riskC_beta0.3 --cfg '{"use_cleared": true, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech --name hi_riskC_D0 --cfg '{"use_cleared": true, "D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech --name hi_riskC_D1 --cfg '{"use_cleared": true, "D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech --name hi_riskC_D7 --cfg '{"use_cleared": true, "D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech --name hi_riskC_beta0.0 --cfg '{"use_cleared": true, "beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech --name hi_riskC_beta0.3 --cfg '{"use_cleared": true, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech --name hi_riskC_D0 --cfg '{"use_cleared": true, "D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech --name hi_riskC_D1 --cfg '{"use_cleared": true, "D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech --name hi_riskC_D7 --cfg '{"use_cleared": true, "D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech --name hi_riskC_beta0.0 --cfg '{"use_cleared": true, "beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech --name hi_riskC_beta0.3 --cfg '{"use_cleared": true, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech --name hi_riskC_D0 --cfg '{"use_cleared": true, "D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech --name hi_riskC_D1 --cfg '{"use_cleared": true, "D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech --name hi_riskC_D7 --cfg '{"use_cleared": true, "D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech --name hi_riskC_beta0.0 --cfg '{"use_cleared": true, "beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech --name hi_riskC_beta0.3 --cfg '{"use_cleared": true, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag mech --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag mech --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag mech --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag mech --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag mech --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1

@@ -1,0 +1,72 @@
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.1_l0_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.1_l0_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.1_l0_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.1_l0_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.1_l0_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.1_l0_g1_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.1_l0.5_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.1_l0.5_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.1_l0.5_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.1_l0.5_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.1_l0.5_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.1_l0.5_g1_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.1_l1_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.1_l1_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.1_l1_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.1_l1_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.1_l1_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.1,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.1_l1_g1_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.2_l0_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.2_l0_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.2_l0_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.2_l0_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.2_l0_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.2_l0_g1_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.2_l0.5_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.2_l0.5_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.2_l0.5_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.2_l0.5_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.2_l0.5_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.2_l0.5_g1_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.2_l1_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.2_l1_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.2_l1_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.2_l1_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.2_l1_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.2,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.2_l1_g1_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.3_l0_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.3_l0_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.3_l0_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.3_l0_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.3_l0_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.3_l0_g1_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.3_l0.5_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.3_l0.5_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0.5,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.3_l0.5_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.3_l0.5_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.3_l0.5_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":0.5,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.3_l0.5_g1_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.3_l1_g0.5_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.3_l1_g0.5_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":1,"gamma":0.5}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.3_l1_g0.5_s102.json
+python3 sim.py --data paysim --policy pax --seed 100 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s100.json results/dev/pax_e0.3_l1_g1_s100.json
+python3 sim.py --data paysim --policy pax --seed 101 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s101.json results/dev/pax_e0.3_l1_g1_s101.json
+python3 sim.py --data paysim --policy pax --seed 102 --tag dev --t_start 1 --t_end 10 --prm '{"eps":0.3,"lam":1,"gamma":1}' > /dev/null 2>&1; mv results/dev/paysim_pax_s102.json results/dev/pax_e0.3_l1_g1_s102.json
+python3 sim.py --data paysim --policy risk --seed 100 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 101 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 102 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 100 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 101 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy random --seed 102 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 100 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 101 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 102 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 100 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 101 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy div --seed 102 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 100 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 101 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 102 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 100 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 101 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 102 --tag dev --t_start 1 --t_end 10 >/dev/null 2>&1

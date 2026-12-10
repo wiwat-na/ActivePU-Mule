@@ -1,0 +1,160 @@
+                      det    prec  recall  auc_recall      ap  det_within  ttd_det_med_h
+data     policy                                                                         
+elliptic c2al         2.4  0.0019  0.0007      0.0003  0.9359      0.0004      2053.3333
+         div          7.2  0.0056  0.0020      0.0018  0.9344      0.0010      2066.4000
+         paxOwn    1019.9  0.7968  0.2883      0.1643  0.9367      0.0039      6888.0000
+         paxTr     1026.1  0.8016  0.2900      0.1645  0.9386      0.0166      4838.4000
+         random      94.6  0.0739  0.0267      0.0149  0.9389      0.0040      5157.6000
+         randrisk   785.0  0.6133  0.2219      0.1298  0.9427      0.0243      5140.8000
+         risk      1020.0  0.7969  0.2883      0.1648  0.9361      0.0037      6753.6000
+         unc        704.8  0.5506  0.1992      0.1293  0.9428      0.0597      3124.8000
+hi       c2al         1.5  0.0015  0.0005      0.0003  0.1259      0.0001       126.0000
+         div         18.3  0.0182  0.0062      0.0036  0.1083      0.0044        51.6000
+         paxOwn     162.1  0.1608  0.0553      0.0250  0.1493      0.0257        85.2000
+         paxTr       52.6  0.0522  0.0179      0.0080  0.1350      0.0058       103.2000
+         random       3.6  0.0036  0.0012      0.0006  0.1297      0.0003       111.0000
+         randrisk    18.8  0.0187  0.0064      0.0030  0.1295      0.0019       107.4000
+         risk       154.4  0.1532  0.0526      0.0242  0.1438      0.0251        80.4000
+         unc         17.2  0.0171  0.0059      0.0034  0.1232      0.0016       112.2000
+li       c2al         0.9  0.0010  0.0004      0.0001  0.0546      0.0001        97.0000
+         div         11.4  0.0129  0.0044      0.0021  0.0534      0.0039        34.2000
+         paxOwn      37.2  0.0422  0.0145      0.0076  0.0536      0.0033       113.4000
+         paxTr       20.8  0.0236  0.0081      0.0039  0.0572      0.0030       105.0000
+         random       2.7  0.0031  0.0011      0.0005  0.0553      0.0004       114.6000
+         randrisk    12.5  0.0142  0.0049      0.0026  0.0575      0.0014       112.2000
+         risk        35.8  0.0406  0.0140      0.0078  0.0536      0.0036       107.4000
+         unc         16.3  0.0185  0.0064      0.0037  0.0555      0.0026        92.4000
+paysim   c2al        15.6  0.0070  0.0024      0.0014  0.2085      0.0001       302.4000
+         div         16.3  0.0073  0.0025      0.0014  0.2034      0.0009       115.2000
+         paxOwn     570.8  0.2564  0.0892      0.0427  0.1969      0.0399        96.0000
+         random      16.1  0.0072  0.0025      0.0013  0.2095      0.0002       285.6000
+         randrisk    38.6  0.0173  0.0060      0.0032  0.2106      0.0003       298.8000
+         risk       502.1  0.2256  0.0785      0.0499  0.1801      0.0100       196.8000
+         unc         33.9  0.0152  0.0053      0.0029  0.2120      0.0008       252.0000
+         data      metric     pax  baseline       diff       p  p_holm
+0    elliptic         det  paxOwn      c2al  1017.5000  0.0020  0.0117
+1    elliptic         det  paxOwn       div  1012.7000  0.0020  0.0098
+2    elliptic         det  paxOwn    random   925.3000  0.0020  0.0078
+3    elliptic         det  paxOwn  randrisk   234.9000  0.0020  0.0059
+4    elliptic         det  paxOwn       unc   315.1000  0.0020  0.0039
+5    elliptic         det  paxOwn      risk    -0.1000  0.9844  0.9844
+6    elliptic         det   paxTr      c2al  1023.7000  0.0020  0.0117
+7    elliptic         det   paxTr       div  1018.9000  0.0020  0.0098
+8    elliptic         det   paxTr    random   931.5000  0.0020  0.0078
+9    elliptic         det   paxTr  randrisk   241.1000  0.0020  0.0059
+10   elliptic         det   paxTr       unc   321.3000  0.0020  0.0039
+11   elliptic         det   paxTr      risk     6.1000  0.2715  0.2715
+12   elliptic  auc_recall  paxOwn      c2al     0.1640  0.0020  0.0117
+13   elliptic  auc_recall  paxOwn       div     0.1625  0.0020  0.0098
+14   elliptic  auc_recall  paxOwn    random     0.1494  0.0020  0.0078
+15   elliptic  auc_recall  paxOwn  randrisk     0.0345  0.0020  0.0059
+16   elliptic  auc_recall  paxOwn       unc     0.0350  0.0020  0.0039
+17   elliptic  auc_recall  paxOwn      risk    -0.0005  0.1602  0.1602
+18   elliptic  auc_recall   paxTr      c2al     0.1642  0.0020  0.0117
+19   elliptic  auc_recall   paxTr       div     0.1627  0.0020  0.0098
+20   elliptic  auc_recall   paxTr    random     0.1496  0.0020  0.0078
+21   elliptic  auc_recall   paxTr  randrisk     0.0347  0.0020  0.0059
+22   elliptic  auc_recall   paxTr       unc     0.0351  0.0020  0.0039
+23   elliptic  auc_recall   paxTr      risk    -0.0003  0.0645  0.0645
+24   elliptic          ap  paxOwn  randrisk    -0.0060  0.0039  0.0234
+25   elliptic          ap  paxOwn       unc    -0.0061  0.0098  0.0488
+26   elliptic          ap  paxOwn    random    -0.0022  0.0371  0.1484
+27   elliptic          ap  paxOwn       div     0.0023  0.0645  0.1934
+28   elliptic          ap  paxOwn      c2al     0.0008  0.3750  0.7500
+29   elliptic          ap  paxOwn      risk     0.0006  0.4922  0.4922
+30   elliptic          ap   paxTr       unc    -0.0042  0.0039  0.0234
+31   elliptic          ap   paxTr  randrisk    -0.0041  0.0098  0.0488
+32   elliptic          ap   paxTr      c2al     0.0027  0.0273  0.1094
+33   elliptic          ap   paxTr       div     0.0042  0.0371  0.1113
+34   elliptic          ap   paxTr      risk     0.0025  0.1309  0.2617
+35   elliptic          ap   paxTr    random    -0.0003  0.9219  0.9219
+36         hi         det  paxOwn      c2al   160.6000  0.0020  0.0117
+37         hi         det  paxOwn       div   143.8000  0.0020  0.0098
+38         hi         det  paxOwn    random   158.5000  0.0020  0.0078
+39         hi         det  paxOwn  randrisk   143.3000  0.0020  0.0059
+40         hi         det  paxOwn       unc   144.9000  0.0020  0.0039
+41         hi         det  paxOwn      risk     7.7000  0.1035  0.1035
+42         hi         det   paxTr      c2al    51.1000  0.0020  0.0117
+43         hi         det   paxTr    random    49.0000  0.0020  0.0098
+44         hi         det   paxTr  randrisk    33.8000  0.0020  0.0078
+45         hi         det   paxTr      risk  -101.8000  0.0020  0.0059
+46         hi         det   paxTr       unc    35.4000  0.0020  0.0039
+47         hi         det   paxTr       div    34.3000  0.0039  0.0039
+48         hi  auc_recall  paxOwn      c2al     0.0247  0.0020  0.0117
+49         hi  auc_recall  paxOwn       div     0.0214  0.0020  0.0098
+50         hi  auc_recall  paxOwn    random     0.0243  0.0020  0.0078
+51         hi  auc_recall  paxOwn  randrisk     0.0219  0.0020  0.0059
+52         hi  auc_recall  paxOwn       unc     0.0216  0.0020  0.0039
+53         hi  auc_recall  paxOwn      risk     0.0008  0.3750  0.3750
+54         hi  auc_recall   paxTr      c2al     0.0077  0.0020  0.0117
+55         hi  auc_recall   paxTr    random     0.0074  0.0020  0.0098
+56         hi  auc_recall   paxTr  randrisk     0.0050  0.0020  0.0078
+57         hi  auc_recall   paxTr      risk    -0.0162  0.0020  0.0059
+58         hi  auc_recall   paxTr       unc     0.0046  0.0020  0.0039
+59         hi  auc_recall   paxTr       div     0.0044  0.0039  0.0039
+60         hi          ap  paxOwn      c2al     0.0234  0.0020  0.0117
+61         hi          ap  paxOwn       div     0.0409  0.0020  0.0098
+62         hi          ap  paxOwn    random     0.0196  0.0020  0.0078
+63         hi          ap  paxOwn  randrisk     0.0198  0.0020  0.0059
+64         hi          ap  paxOwn       unc     0.0261  0.0020  0.0039
+65         hi          ap  paxOwn      risk     0.0054  0.1055  0.1055
+66         hi          ap   paxTr       div     0.0266  0.0020  0.0117
+67         hi          ap   paxTr       unc     0.0118  0.0488  0.2441
+68         hi          ap   paxTr      risk    -0.0089  0.0840  0.3359
+69         hi          ap   paxTr      c2al     0.0090  0.1309  0.3926
+70         hi          ap   paxTr    random     0.0052  0.3223  0.6445
+71         hi          ap   paxTr  randrisk     0.0055  0.7695  0.7695
+72         li         det  paxOwn      c2al    36.3000  0.0020  0.0117
+73         li         det  paxOwn       div    25.8000  0.0020  0.0098
+74         li         det  paxOwn    random    34.5000  0.0020  0.0078
+75         li         det  paxOwn  randrisk    24.7000  0.0020  0.0059
+76         li         det  paxOwn       unc    20.9000  0.0020  0.0039
+77         li         det  paxOwn      risk     1.4000  0.4727  0.4727
+78         li         det   paxTr      c2al    19.9000  0.0020  0.0117
+79         li         det   paxTr       div     9.4000  0.0020  0.0098
+80         li         det   paxTr    random    18.1000  0.0020  0.0078
+81         li         det   paxTr      risk   -15.0000  0.0020  0.0059
+82         li         det   paxTr  randrisk     8.3000  0.0059  0.0117
+83         li         det   paxTr       unc     4.5000  0.0547  0.0547
+84         li  auc_recall  paxOwn      c2al     0.0074  0.0020  0.0117
+85         li  auc_recall  paxOwn       div     0.0055  0.0020  0.0098
+86         li  auc_recall  paxOwn    random     0.0070  0.0020  0.0078
+87         li  auc_recall  paxOwn  randrisk     0.0049  0.0020  0.0059
+88         li  auc_recall  paxOwn       unc     0.0038  0.0039  0.0078
+89         li  auc_recall  paxOwn      risk    -0.0002  0.6250  0.6250
+90         li  auc_recall   paxTr      c2al     0.0037  0.0020  0.0117
+91         li  auc_recall   paxTr       div     0.0018  0.0020  0.0098
+92         li  auc_recall   paxTr    random     0.0033  0.0020  0.0078
+93         li  auc_recall   paxTr      risk    -0.0039  0.0020  0.0059
+94         li  auc_recall   paxTr  randrisk     0.0012  0.0273  0.0547
+95         li  auc_recall   paxTr       unc     0.0002  0.7695  0.7695
+96         li          ap  paxOwn  randrisk    -0.0039  0.0273  0.1641
+97         li          ap  paxOwn    random    -0.0017  0.1309  0.6543
+98         li          ap  paxOwn       unc    -0.0020  0.1602  0.6406
+99         li          ap  paxOwn      c2al    -0.0010  0.2324  0.6973
+100        li          ap  paxOwn       div     0.0002  1.0000  1.0000
+101        li          ap  paxOwn      risk     0.0000  1.0000  1.0000
+102        li          ap   paxTr      risk     0.0036  0.0059  0.0352
+103        li          ap   paxTr       div     0.0037  0.0137  0.0684
+104        li          ap   paxTr      c2al     0.0026  0.0195  0.0781
+105        li          ap   paxTr    random     0.0018  0.1309  0.3926
+106        li          ap   paxTr       unc     0.0016  0.1309  0.2617
+107        li          ap   paxTr  randrisk    -0.0003  0.8457  0.8457
+108    paysim         det  paxOwn      c2al   555.2000  0.0020  0.0117
+109    paysim         det  paxOwn       div   554.5000  0.0020  0.0098
+110    paysim         det  paxOwn    random   554.7000  0.0020  0.0078
+111    paysim         det  paxOwn  randrisk   532.2000  0.0020  0.0059
+112    paysim         det  paxOwn       unc   536.9000  0.0020  0.0039
+113    paysim         det  paxOwn      risk    68.7000  0.0137  0.0137
+114    paysim  auc_recall  paxOwn      c2al     0.0413  0.0020  0.0117
+115    paysim  auc_recall  paxOwn       div     0.0413  0.0020  0.0098
+116    paysim  auc_recall  paxOwn    random     0.0413  0.0020  0.0078
+117    paysim  auc_recall  paxOwn  randrisk     0.0394  0.0020  0.0059
+118    paysim  auc_recall  paxOwn      risk    -0.0072  0.0020  0.0039
+119    paysim  auc_recall  paxOwn       unc     0.0398  0.0020  0.0020
+120    paysim          ap  paxOwn    random    -0.0126  0.0020  0.0117
+121    paysim          ap  paxOwn      risk     0.0168  0.0039  0.0195
+122    paysim          ap  paxOwn       unc    -0.0151  0.0039  0.0156
+123    paysim          ap  paxOwn  randrisk    -0.0137  0.0059  0.0176
+124    paysim          ap  paxOwn       div    -0.0064  0.0273  0.0547
+125    paysim          ap  paxOwn      c2al    -0.0116  0.0371  0.0371

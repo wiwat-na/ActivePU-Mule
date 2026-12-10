@@ -1,0 +1,340 @@
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag abl --name hi_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag abl --name hi_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag abl --name hi_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag abl --name hi_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag abl --name hi_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag abl --name hi_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag abl --name hi_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag abl --name hi_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_paxAbl_lam0.5 --prm '{"eps": 0.1, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_paxAbl_gamma0 --prm '{"eps": 0.1, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_paxAbl_nodiv --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_paxAbl_xglobal --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag abl --name hi_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 0 --tag abl --name hi_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag abl --name hi_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag abl --name hi_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag abl --name hi_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag abl --name hi_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag abl --name hi_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag abl --name hi_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag abl --name hi_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 1 --tag abl --name hi_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_paxAbl_lam0.5 --prm '{"eps": 0.1, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_paxAbl_gamma0 --prm '{"eps": 0.1, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_paxAbl_nodiv --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_paxAbl_xglobal --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag abl --name hi_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 1 --tag abl --name hi_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag abl --name hi_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag abl --name hi_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag abl --name hi_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag abl --name hi_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag abl --name hi_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag abl --name hi_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag abl --name hi_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 2 --tag abl --name hi_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_paxAbl_lam0.5 --prm '{"eps": 0.1, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_paxAbl_gamma0 --prm '{"eps": 0.1, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_paxAbl_nodiv --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_paxAbl_xglobal --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag abl --name hi_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 2 --tag abl --name hi_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag abl --name hi_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag abl --name hi_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag abl --name hi_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag abl --name hi_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag abl --name hi_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag abl --name hi_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag abl --name hi_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 3 --tag abl --name hi_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_paxAbl_lam0.5 --prm '{"eps": 0.1, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_paxAbl_gamma0 --prm '{"eps": 0.1, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_paxAbl_nodiv --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_paxAbl_xglobal --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag abl --name hi_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 3 --tag abl --name hi_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag abl --name hi_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag abl --name hi_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag abl --name hi_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag abl --name hi_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag abl --name hi_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag abl --name hi_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag abl --name hi_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 4 --tag abl --name hi_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_paxAbl_lam0.5 --prm '{"eps": 0.1, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_paxAbl_gamma0 --prm '{"eps": 0.1, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_paxAbl_nodiv --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_paxAbl_xglobal --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag abl --name hi_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy pax --seed 4 --tag abl --name hi_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.1, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag abl --name elliptic_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag abl --name elliptic_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag abl --name elliptic_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag abl --name elliptic_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag abl --name elliptic_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag abl --name elliptic_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag abl --name elliptic_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag abl --name elliptic_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_paxAbl_lam0.5 --prm '{"eps": 0.3, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_paxAbl_gamma0 --prm '{"eps": 0.3, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_paxAbl_nodiv --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_paxAbl_xglobal --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag abl --name elliptic_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 0 --tag abl --name elliptic_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag abl --name elliptic_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag abl --name elliptic_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag abl --name elliptic_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag abl --name elliptic_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag abl --name elliptic_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag abl --name elliptic_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag abl --name elliptic_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 1 --tag abl --name elliptic_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_paxAbl_lam0.5 --prm '{"eps": 0.3, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_paxAbl_gamma0 --prm '{"eps": 0.3, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_paxAbl_nodiv --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_paxAbl_xglobal --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag abl --name elliptic_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 1 --tag abl --name elliptic_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag abl --name elliptic_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag abl --name elliptic_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag abl --name elliptic_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag abl --name elliptic_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag abl --name elliptic_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag abl --name elliptic_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag abl --name elliptic_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 2 --tag abl --name elliptic_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_paxAbl_lam0.5 --prm '{"eps": 0.3, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_paxAbl_gamma0 --prm '{"eps": 0.3, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_paxAbl_nodiv --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_paxAbl_xglobal --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag abl --name elliptic_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 2 --tag abl --name elliptic_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag abl --name elliptic_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag abl --name elliptic_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag abl --name elliptic_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag abl --name elliptic_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag abl --name elliptic_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag abl --name elliptic_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag abl --name elliptic_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 3 --tag abl --name elliptic_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_paxAbl_lam0.5 --prm '{"eps": 0.3, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_paxAbl_gamma0 --prm '{"eps": 0.3, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_paxAbl_nodiv --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_paxAbl_xglobal --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag abl --name elliptic_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 3 --tag abl --name elliptic_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag abl --name elliptic_unc_D0 --cfg '{"D": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_D0 --cfg '{"D": 0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag abl --name elliptic_unc_D1 --cfg '{"D": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_D1 --cfg '{"D": 1}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag abl --name elliptic_unc_D7 --cfg '{"D": 7}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_D7 --cfg '{"D": 7}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag abl --name elliptic_unc_beta0.0 --cfg '{"beta": 0.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_beta0.0 --cfg '{"beta": 0.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag abl --name elliptic_unc_beta0.3 --cfg '{"beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_beta0.3 --cfg '{"beta": 0.3}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag abl --name elliptic_unc_kappa0.25 --cfg '{"kappa": 0.25}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_kappa0.25 --cfg '{"kappa": 0.25}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag abl --name elliptic_unc_kappa1.0 --cfg '{"kappa": 1.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_kappa1.0 --cfg '{"kappa": 1.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 4 --tag abl --name elliptic_unc_kappa2.0 --cfg '{"kappa": 2.0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_kappa2.0 --cfg '{"kappa": 2.0}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_paxAbl_eps0 --prm '{"eps": 0.0, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_paxAbl_eps0.5 --prm '{"eps": 0.5, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_paxAbl_lam0.5 --prm '{"eps": 0.3, "lam": 0.5, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_paxAbl_gamma0 --prm '{"eps": 0.3, "lam": 0, "gamma": 0, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_paxAbl_nodiv --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3, "diverse": false}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_paxAbl_xglobal --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 0}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_naive --cfg '{"naive": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_naive --cfg '{"naive": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag abl --name elliptic_risk_cleared --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy pax --seed 4 --tag abl --name elliptic_pax_cleared --cfg '{"use_cleared": true}' --prm '{"eps": 0.3, "lam": 0, "gamma": 1, "xpool": 3}' > /dev/null 2>&1

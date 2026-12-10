@@ -1,0 +1,26 @@
+{
+ "paysim": {
+  "eps": 0.1,
+  "lam": 0.25,
+  "gamma": 1,
+  "xpool": 10
+ },
+ "hi": {
+  "eps": 0.1,
+  "lam": 0,
+  "gamma": 1,
+  "xpool": 3
+ },
+ "li": {
+  "eps": 0.3,
+  "lam": 0,
+  "gamma": 1,
+  "xpool": 3
+ },
+ "elliptic": {
+  "eps": 0.3,
+  "lam": 0,
+  "gamma": 1,
+  "xpool": 3
+ }
+}
