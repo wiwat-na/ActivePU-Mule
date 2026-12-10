@@ -1,0 +1,785 @@
+python3 sim.py --data paysim --policy risk --seed 10 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 10 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 10 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 10 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 10 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 10 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 10 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 10 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 11 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 11 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 11 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 11 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 11 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 11 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 11 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 11 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 12 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 12 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 12 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 12 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 12 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 12 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 12 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 12 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 13 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 13 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 13 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 13 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 13 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 13 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 13 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 13 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 14 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 14 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 14 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 14 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 14 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 14 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 14 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 14 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 15 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 15 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 15 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 15 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 15 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 15 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 15 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 15 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 16 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 16 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 16 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 16 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 16 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 16 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 16 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 16 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 17 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 17 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 17 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 17 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 17 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 17 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 17 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 17 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 18 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 18 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 18 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 18 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 18 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 18 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 18 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 18 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 19 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 19 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 19 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 19 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 19 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 19 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 19 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 19 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 20 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 20 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 20 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 20 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 20 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 20 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 20 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 20 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 21 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 21 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 21 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 21 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 21 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 21 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 21 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 21 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 22 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 22 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 22 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 22 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 22 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 22 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 22 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 22 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 23 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 23 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 23 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 23 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 23 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 23 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 23 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 23 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 24 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 24 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 24 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 24 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 24 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 24 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 24 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 24 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 25 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 25 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 25 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 25 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 25 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 25 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 25 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 25 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 26 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 26 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 26 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 26 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 26 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 26 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 26 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 26 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 27 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 27 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 27 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 27 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 27 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 27 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 27 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 27 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 28 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 28 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 28 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 28 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 28 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 28 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 28 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 28 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 29 --tag main30 --name paysim_risk > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 29 --tag main30 --name paysim_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 29 --tag main30 --name hi_risk > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 29 --tag main30 --name hi_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 29 --tag main30 --name li_risk > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 29 --tag main30 --name li_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 29 --tag main30 --name elliptic_risk > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 29 --tag main30 --name elliptic_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag base2 --name paysim_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag base2 --name paysim_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag base2 --name paysim_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag base2 --name hi_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag base2 --name hi_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag base2 --name hi_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag base2 --name li_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag base2 --name li_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag base2 --name li_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag base2 --name elliptic_riskPN --cfg '{"use_cleared": true, "learner": "pn"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag base2 --name elliptic_riskPNUw --cfg '{"use_cleared": true, "learner": "pnu_w"}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag base2 --name elliptic_riskCdedup --cfg '{"use_cleared": true, "dedup": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag mech2 --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag mech2 --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag mech2 --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag mech2 --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag mech2 --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag mech2 --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag mech2 --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag mech2 --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag mech2 --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag mech2 --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag mech2 --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag mech2 --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag mech2 --name paysim_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag mech2 --name paysim_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag mech2 --name paysim_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag mech2 --name paysim_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag mech2 --name hi_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag mech2 --name hi_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag mech2 --name hi_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag mech2 --name hi_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag mech2 --name li_riskRN --cfg '{"rand_neg": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag mech2 --name li_riskRNv --cfg '{"rand_neg": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag mech2 --name li_riskRM --cfg '{"risk_match": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag mech2 --name li_riskRMv --cfg '{"risk_match": true, "verified": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag budget --name paysim_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag budget --name paysim_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag budget --name paysim_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag budget --name paysim_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag budget --name hi_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag budget --name hi_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag budget --name hi_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag budget --name hi_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag budget --name li_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag budget --name li_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag budget --name li_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag budget --name li_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag budget --name elliptic_risk_B50 --cfg '{"B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag budget --name elliptic_riskC_B50 --cfg '{"use_cleared": true, "B": 50}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag budget --name elliptic_risk_B100 --cfg '{"B": 100}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag budget --name elliptic_riskC_B100 --cfg '{"use_cleared": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 0 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 0 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 0 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 0 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 0 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 0 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 0 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 0 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 1 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 1 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 1 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 1 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 1 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 1 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 1 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 1 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 2 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 2 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 2 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 2 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 2 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 2 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 2 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 2 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 3 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 3 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 3 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 3 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 3 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 3 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 3 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 3 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 4 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 4 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 4 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 4 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 4 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 4 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 4 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 4 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 5 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 5 --tag mainCx --name paysim_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 5 --tag mainCx --name paysim_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 5 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 5 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 5 --tag mainCx --name hi_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 5 --tag mainCx --name hi_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 5 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 5 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 5 --tag mainCx --name li_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 5 --tag mainCx --name li_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 5 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 5 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 5 --tag mainCx --name elliptic_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 5 --tag mainCx --name elliptic_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 5 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 6 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 6 --tag mainCx --name paysim_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 6 --tag mainCx --name paysim_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 6 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 6 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 6 --tag mainCx --name hi_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 6 --tag mainCx --name hi_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 6 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 6 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 6 --tag mainCx --name li_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 6 --tag mainCx --name li_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 6 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 6 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 6 --tag mainCx --name elliptic_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 6 --tag mainCx --name elliptic_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 6 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 7 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 7 --tag mainCx --name paysim_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 7 --tag mainCx --name paysim_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 7 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 7 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 7 --tag mainCx --name hi_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 7 --tag mainCx --name hi_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 7 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 7 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 7 --tag mainCx --name li_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 7 --tag mainCx --name li_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 7 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 7 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 7 --tag mainCx --name elliptic_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 7 --tag mainCx --name elliptic_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 7 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 8 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 8 --tag mainCx --name paysim_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 8 --tag mainCx --name paysim_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 8 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 8 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 8 --tag mainCx --name hi_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 8 --tag mainCx --name hi_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 8 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 8 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 8 --tag mainCx --name li_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 8 --tag mainCx --name li_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 8 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 8 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 8 --tag mainCx --name elliptic_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 8 --tag mainCx --name elliptic_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 8 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data paysim --policy c2al --seed 9 --tag mainCx2 --name paysim_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy unc --seed 9 --tag mainCx --name paysim_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 9 --tag mainCx --name paysim_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy oracle --seed 9 --tag oracle --name paysim_oracle > /dev/null 2>&1
+python3 sim.py --data hi --policy c2al --seed 9 --tag mainCx2 --name hi_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 9 --tag mainCx --name hi_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 9 --tag mainCx --name hi_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy oracle --seed 9 --tag oracle --name hi_oracle > /dev/null 2>&1
+python3 sim.py --data li --policy c2al --seed 9 --tag mainCx2 --name li_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 9 --tag mainCx --name li_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 9 --tag mainCx --name li_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy oracle --seed 9 --tag oracle --name li_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy c2al --seed 9 --tag mainCx2 --name elliptic_c2alC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 9 --tag mainCx --name elliptic_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 9 --tag mainCx --name elliptic_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy oracle --seed 9 --tag oracle --name elliptic_oracle > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 0 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 0 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 0 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 0 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 0 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 0 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 1 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 1 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 1 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 1 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 1 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 1 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 2 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 2 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 2 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 2 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 2 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 2 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 3 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 3 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 3 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 3 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 3 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 3 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 4 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 4 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 4 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 4 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 4 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 5 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 5 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 5 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 5 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 5 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 5 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 6 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 6 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 6 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 6 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 6 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 6 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 7 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 7 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 7 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 7 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 7 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 7 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 8 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 8 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 8 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 8 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 8 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 8 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag robust --name elliptic_risk_local --cfg '{"local_only": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag robust --name elliptic_riskC_local --cfg '{"use_cleared": true, "local_only": true}' > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 9 --tag robust --name hialt_risk > /dev/null 2>&1
+python3 sim.py --data hialt --policy risk --seed 9 --tag robust --name hialt_riskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag robust --name paysim_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag robust --name hi_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data li --policy risk --seed 9 --tag robust --name li_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 9 --tag robust --name elliptic_riskC_exp5 --cfg '{"use_cleared": true, "n_expiry": 5}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag robust --name paysim_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy risk --seed 9 --tag robust --name paysim_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag robust --name hi_risk_a02 --cfg '{"alpha": 0.02}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 9 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1

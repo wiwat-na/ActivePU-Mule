@@ -66,3 +66,15 @@ python figs.py; python figs2.py           # figures/
 ## License
 
 MIT (see `LICENSE`). The datasets keep their original licenses and are not redistributed here.
+
+## Revision 1 (December 2026)
+
+Added for the revised manuscript:
+
+- `sim.py`: learner variants (`"learner": "pn"`, `"learner": "pnu_w"`, `"dedup"`, `"n_expiry"`), mechanism controls (`"rand_neg"`, `"risk_match"`, each with a diagnostic `"verified"` flag that uses the oracle), a diagnostic `oracle` policy, `"local_only"` Elliptic features, fixed budgets (`"B"`), and evaluation-only log fields (`nN`, `nN_mule`, `nP_false`, `n_cand`, `sel_pct`). All options default to off; default runs reproduce the original results exactly.
+- `prep_tx.py`: `FX_PAST=1` (exchange rates from the first four days only) and `FULL_RANGE=1` (all days) for the HI-Small-alt robustness dataset.
+- `tests/test_leak_v2.py`: 48-check leakage audit (counterfactual labels for every policy and learner with the external report stream held fixed, plus prefix invariance). Run `NJ=1 python tests/test_leak_v2.py hi` (or `elliptic`, `li`, `paysim`). Output: `results/leak_test_v2.txt`.
+- Jobs: `jobs/jobs_rev2.txt` (revision runs actually executed), `jobs/jobs_hard.txt` (hardness diagnostic). Run with `NJ=1 python runjobs.py jobs/jobs_rev2.txt 4`.
+- Analysis: `rev_analysis.py` (paired effects, bootstrap intervals, exact permutation and sign tests, Holm, TOST), `policy_table.py`, `make_tables_v3.py` (all tables of the revised manuscript), `figs_rev.py` (Figures 1 and 2), `figs2.py` (Figure 3), `ledger.py` (run ledger, Table S1), `supp_tuning.py` (PAX tuning surfaces, Table S3).
+
+Set `NJ=1` when running several simulations in parallel: LightGBM with several threads per process on an oversubscribed machine is many times slower.

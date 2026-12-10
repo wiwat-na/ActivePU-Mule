@@ -1,0 +1,9 @@
+python3 sim.py --data paysim --policy unc --seed 0 --tag hard --name paysim_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysim --policy randrisk --seed 0 --tag hard --name paysim_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy unc --seed 0 --tag hard --name hi_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy randrisk --seed 0 --tag hard --name hi_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy unc --seed 0 --tag hard --name li_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data li --policy randrisk --seed 0 --tag hard --name li_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy unc --seed 0 --tag hard --name elliptic_uncC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy randrisk --seed 0 --tag hard --name elliptic_randriskC --cfg '{"use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hi --policy risk --seed 4 --tag robust --name hi_riskC_a02 --cfg '{"use_cleared": true, "alpha": 0.02}' > /dev/null 2>&1

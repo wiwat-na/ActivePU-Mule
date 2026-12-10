@@ -21,7 +21,7 @@ fig.tight_layout(rect=(0,0.08,1,1)); fig.savefig(OUT+"fig1_learner_effect.png",d
 W=pd.read_csv("results/mech_report.csv"); W=W[W.exp=="grid"]
 def key(a): return "default" if a=="riskC" else a.split("_",1)[1]
 W["s"]=W.A.map(key); W["ratio"]=W.meanA/W.meanB
-panels=[("Mean feedback delay D (rounds)",[("D0",0),("D1",1),("default",3),("D7",7)]),
+panels=[("Delay scale D (rounds; 0 = next-round feedback)",[("D0",0),("D1",1),("default",3),("D7",7)]),
         ("Analyst miss rate β",[("beta0.0",0),("default",0.1),("beta0.3",0.3)]),
         ("Budget ratio κ",[("kappa0.25",0.25),("default",0.5),("kappa1.0",1),("kappa2.0",2)])]
 DC={"paysim":("#257de0","o","PaySim"),"hi":("#f47230","s","AMLworld HI-Small")}

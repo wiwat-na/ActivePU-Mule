@@ -24,6 +24,8 @@ else:
     # USD rate per currency from cross-currency pairs (median), unlabeled info only
     rates = {"US Dollar": 1.0}
     x = df[(df.cur_paid != df.cur_recv) & (df.amt_paid > 0) & (df.amt_recv > 0)]
+    if os.environ.get("FX_PAST"):   # robustness: exchange rates from the development window (days 1-4) only
+        x = x[x.ts < x.ts.min() + pd.Timedelta(days=4)]
     for cur in df.cur_paid.unique():
         if cur in rates: continue
         a = x[(x.cur_paid == cur) & (x.cur_recv == "US Dollar")]; b = x[(x.cur_recv == cur) & (x.cur_paid == "US Dollar")]
@@ -31,7 +33,7 @@ else:
         rates[cur] = float(np.median(rr)) if len(rr) else 1.0
     df["usd"] = df.amt_paid * df.cur_paid.map(rates)
     df["r"] = ((df.ts - df.ts.min()).dt.total_seconds() // (12 * 3600)).astype(int)  # 12h rounds
-    df = df[df.r <= 21]                                       # days 1-11
+    if not os.environ.get("FULL_RANGE"): df = df[df.r <= 21]   # days 1-11 (robustness run: FULL_RANGE=1 keeps all days)
     cats = sorted(df.fmt.unique()); df["cat"] = df.fmt.map({c: i for i, c in enumerate(cats)}).astype(np.int8)
     df["src"], df["dst"] = df.fb + "_" + df.fa, df.tb + "_" + df.ta
     df = df[df.src != df.dst]                                 # drop self-transfers (reinvestment)

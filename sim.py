@@ -106,7 +106,7 @@ class EllipticData:
     def available(self):  # the simulator can only answer for labelled nodes (pool restriction, not a label leak)
         return self.labelled & (self.node_round < self.t)
 
-    def X(self, idx): return self.Xall[idx]
+    def X(self, idx): return self.Xall[idx][:, : self.nfeat] if getattr(self, "nfeat", None) else self.Xall[idx]
 
     def edges_before(self, t):
         m = self.er < t
@@ -119,8 +119,9 @@ def load(name):
 
 # ----------------------------------------------------------------------------- oracle (ground truth lives here only)
 class Oracle:
-    def __init__(self, mule_round, cfg, seed):
+    def __init__(self, mule_round, cfg, seed, mr_exo=None):
         self._mr = mule_round; n = len(mule_round); rng = np.random.default_rng(seed + 7919)
+        self._mr_exo = mule_round if mr_exo is None else mr_exo   # leakage test: hold the external report stream fixed
         self.cfg = cfg
         # common random numbers: identical draws for every policy under the same seed
         self.u_obs = rng.random((n, 4), dtype=np.float32)       # investigator error coin, per (account, k-th visit)
@@ -149,7 +150,7 @@ class Oracle:
 
     def exogenous(self, t, exclude):
         """Accounts reported by an external channel (e.g. victim complaints) that arrive exactly at round t."""
-        mr = self._mr
+        mr = self._mr_exo
         m = self.exo_coin & (mr >= 0) & (mr + self.exo_delay == t) & ~exclude
         return np.flatnonzero(m)
 
@@ -163,7 +164,7 @@ LGB = dict(n_estimators=100, learning_rate=0.05, num_leaves=15, min_child_sample
            colsample_bytree=0.8, verbose=-1, n_jobs=int(os.environ.get("NJ", 4)))
 
 
-def bagging_pu(XP, XU, Xscore, rng, K=5, extra_X=None, naive=False, XN=None):
+def bagging_pu(XP, XU, Xscore, rng, K=5, extra_X=None, naive=False, XN=None, mode="pu", eta=0.5):
     """BaggingPU (Mordelet & Vert 2014) with LightGBM: each bag = all P vs a random U subsample.
     Returns risk r (mean score) and uncertainty u (std across bags) for Xscore."""
     nP, nU = len(XP), len(XU); m = min(nU, max(3 * nP, 500))
@@ -171,10 +172,19 @@ def bagging_pu(XP, XU, Xscore, rng, K=5, extra_X=None, naive=False, XN=None):
     for k in range(K):
         if naive: ui = rng.choice(nU, min(nU, 20 * m), replace=False)
         else: ui = rng.choice(nU, m, replace=False)
-        Xn = XU[ui] if XN is None else np.vstack([XU[ui], XN])
+        w = None
+        if mode == "pn" and XN is not None and len(XN) >= 10:      # PN-only: confirmed vs cleared, no unlabeled data
+            Xn = XN
+        elif mode == "pnu_w" and XN is not None and len(XN) > 0:   # weighted PNU: PN part and PU part get weights eta, 1-eta
+            Xn = np.vstack([XU[ui], XN]); nu, nn = len(ui), len(XN)
+            w = np.r_[np.ones(nP), np.full(nu, (1 - eta) / nu), np.full(nn, eta / nn)]
+            w[nP:] *= nP / w[nP:].sum()                             # negatives in total weigh as much as positives
+        else:
+            Xn = XU[ui] if XN is None else np.vstack([XU[ui], XN])
         Xt = np.vstack([XP, Xn]); y = np.r_[np.ones(nP), np.zeros(len(Xn))]
-        clf = lgb.LGBMClassifier(**LGB, random_state=int(rng.integers(1 << 30)), scale_pos_weight=len(Xn) / nP)
-        clf.fit(Xt, y); S.append(clf.predict_proba(Xscore)[:, 1])
+        spw = 1.0 if w is not None else len(Xn) / nP
+        clf = lgb.LGBMClassifier(**LGB, random_state=int(rng.integers(1 << 30)), scale_pos_weight=spw)
+        clf.fit(Xt, y, sample_weight=w); S.append(clf.predict_proba(Xscore)[:, 1])
     S = np.array(S)
     return S.mean(0), S.std(0)
 
@@ -249,12 +259,13 @@ PAX_DEFAULT = dict(eps=0.2, lam=0.5, gamma=1.0, diverse=True)
 
 # ----------------------------------------------------------------------------- simulation
 def simulate(name, policy, seed, cfg, prm=None, t_start=1, t_end=None, data=None, verbose=False, record_selections=False,
-             oracle_override=None):
+             oracle_override=None, exo_override=None):
     data = data or load(name)
+    if cfg.get("local_only") and isinstance(data, EllipticData): data.nfeat = 93   # 93 local features (time step excluded)
     T = data.T if t_end is None else t_end
     n = data.n
     mr_true = data._mule_round if oracle_override is None else oracle_override
-    oracle = Oracle(mr_true, cfg, seed)
+    oracle = Oracle(mr_true, cfg, seed, mr_exo=exo_override)
     rng = np.random.default_rng(seed)
     hold = np.random.default_rng(12345).random(n) < cfg["holdout"]       # fixed per dataset, never in the pool
     # budget: kappa x (#non-holdout mules that appear during the selection window) / (#selection rounds)
@@ -264,6 +275,7 @@ def simulate(name, policy, seed, cfg, prm=None, t_start=1, t_end=None, data=None
     P = np.zeros(n, bool)          # observed positives (may include false alarms)
     pend = np.zeros(n, bool); cool = np.full(n, -10 ** 6); visits = np.zeros(n, np.int16)
     clearedN = np.zeros(n, bool)
+    RM = np.zeros(n, bool); new_clear = 0     # risk-matched control set; cleared outcomes that arrived this round
     queue = []                     # (arrival_round, idx, obs)
     log, det_rows, ckpt, sels = [], [], [], []
     detected = np.zeros(n, bool); n_inv = 0; n_fa = 0
@@ -276,7 +288,7 @@ def simulate(name, policy, seed, cfg, prm=None, t_start=1, t_end=None, data=None
             if ta <= t:
                 pend[idx] = False
                 P[idx[obs]] = True
-                cool[idx[~obs]] = t; clearedN[idx[~obs]] = True
+                cool[idx[~obs]] = t; clearedN[idx[~obs]] = True; new_clear += int((~obs).sum())
                 tm = oracle.is_true_mule(idx, ta)  # evaluation only
                 hit = idx[obs & tm & ~detected[idx]]
                 detected[hit] = True
@@ -296,21 +308,30 @@ def simulate(name, policy, seed, cfg, prm=None, t_start=1, t_end=None, data=None
         Pidx = np.flatnonzero(P & ~hold & data.available())
         Xc = data.X(cand)
         ctx = dict(B=min(B, len(cand)), rng=rng, prm=prm, Xc=Xc)
-        if len(Pidx) < 10:   # cold start: same unsupervised rule for every policy
+        if len(Pidx) < 10 and policy != "oracle":   # cold start: same unsupervised rule for every policy
             sub = rng.choice(len(Xc), min(len(Xc), 20000), replace=False)
             iso = IsolationForest(n_estimators=100, random_state=int(rng.integers(1 << 30)), n_jobs=int(os.environ.get("NJ", 4))).fit(Xc[sub])
             sel = np.argsort(iso.score_samples(Xc))[: ctx["B"]]
             r = None
         else:
+            Nmask = clearedN & avail & ~P
+            if cfg.get("n_expiry"): Nmask &= (t - cool) <= cfg["n_expiry"]          # cleared outcomes expire after E rounds
+            if cfg.get("dedup") and cfg.get("use_cleared"): Uidx = np.flatnonzero(avail & ~P & ~Nmask)
             XP = data.X(Pidx); XU = data.X(Uidx)
-            XN = data.X(np.flatnonzero(clearedN & avail & ~P)) if cfg.get("use_cleared") else None
+            XN = data.X(np.flatnonzero(Nmask)) if cfg.get("use_cleared") else None
             if cfg.get("rand_neg"):   # control: as many random unlabeled accounts as there are cleared ones
-                nC = int((clearedN & avail & ~P).sum()); pool_u = np.flatnonzero(avail & ~P & ~clearedN)
+                nC = int(Nmask.sum()); pool_u = np.flatnonzero(avail & ~P & ~clearedN)
+                if cfg.get("verified"):   # DIAGNOSTIC ONLY: oracle removes true mules from the control negatives
+                    pool_u = pool_u[~(oracle.mule_round(pool_u) >= 0)]
                 XN = data.X(rng.choice(pool_u, min(nC, len(pool_u)), replace=False)) if nC > 0 else None
+            if cfg.get("risk_match"):  # control: never-investigated accounts ranked just below the selected ones
+                Rm = RM & avail & ~P & ~clearedN
+                XN = data.X(np.flatnonzero(Rm)) if Rm.any() else None
             ck = (t % 5 == 0) or t == T - 1
             hidx = np.flatnonzero(hold & data.available()) if ck else np.array([], int)
             Xs = np.vstack([Xc, data.X(hidx)]) if ck else Xc
-            r_all, u_all = bagging_pu(XP, XU, Xs, rng, K=cfg["K"], naive=cfg.get("naive", False), XN=XN)
+            r_all, u_all = bagging_pu(XP, XU, Xs, rng, K=cfg["K"], naive=cfg.get("naive", False), XN=XN,
+                                      mode=cfg.get("learner", "pu"), eta=cfg.get("eta", 0.5))
             r, u = r_all[: len(cand)], u_all[: len(cand)]
             if ck and len(hidx):
                 yh = oracle.is_true_mule(hidx, t)
@@ -329,16 +350,29 @@ def simulate(name, policy, seed, cfg, prm=None, t_start=1, t_end=None, data=None
                     deg = np.asarray(A.sum(1)).ravel()
                     coll = lambda idx: np.column_stack([data.X(idx), Ap[idx], Ap[idx] / np.maximum(deg[idx], 1)])
                     ctx["r_coll"], _ = bagging_pu(coll(Pidx), coll(Uidx), coll(cand), rng, K=cfg["K"])
-            sel = POLICIES[policy](ctx)
+            if policy == "oracle":   # DIAGNOSTIC upper bound: ground truth ranks the candidates (never a real policy)
+                tm = oracle.is_true_mule(cand, t).astype(float)
+                sel = np.argsort(-(tm + 0.5 * rng.random(len(cand))))[: ctx["B"]]
+            else:
+                sel = POLICIES[policy](ctx)
+            if cfg.get("risk_match") and new_clear > 0:
+                ranked = np.argsort(-r); nxt = ranked[ctx["B"]: ctx["B"] + 3 * new_clear]
+                nxt = cand[nxt]; nxt = nxt[~RM[nxt]]
+                if cfg.get("verified"): nxt = nxt[~(oracle.mule_round(nxt) >= 0)]   # DIAGNOSTIC ONLY
+                RM[nxt[:new_clear]] = True
+        new_clear = 0
         idx = cand[np.asarray(sel, int)]
+        sel_pct = float(rank01(r)[np.asarray(sel, int)].mean()) if r is not None else np.nan   # pre-query risk percentile of the selected set
         obs, delay = oracle.investigate(idx, visits[idx], t)
         visits[idx] += 1; pend[idx] = True; n_inv += len(idx)
         for dd in np.unique(delay):
             m = delay == dd; queue.append((t + int(dd), idx[m], obs[m]))
         if record_selections: sels.append(np.sort(idx))
         appeared = int(((mr_eval >= 0) & (mr_eval < t) & ~hold).sum())
+        Nm = clearedN & ~P & ~hold; tmN = int((Nm & (mr_eval >= 0) & (mr_eval < t)).sum())   # evaluation only
         log.append(dict(t=t, n_inv=n_inv, n_det=int(detected.sum()), n_fa=n_fa, appeared=appeared, nP=int(P.sum()),
-                        pending=int(pend.sum()), cold=r is None))
+                        pending=int(pend.sum()), cold=r is None, nN=int(Nm.sum()), nN_mule=tmN,
+                        nP_false=int((P & ~((mr_eval >= 0) & (mr_eval < t))).sum()), n_cand=int(len(cand)), sel_pct=sel_pct))
         if verbose:
             print(f"t={t} cand={len(cand)} |P|={len(Pidx)} det={int(detected.sum())} inv={n_inv} fa={n_fa} appeared={appeared}", flush=True)
     return dict(log=log, det=det_rows, ckpt=ckpt, B=B, M=M, sels=sels)
