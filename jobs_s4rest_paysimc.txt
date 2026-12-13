@@ -1,0 +1,80 @@
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4grid_paysimc --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4grid_paysimc --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4grid_paysimc --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4grid_paysimc --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4grid_paysimc --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4scen_paysimc --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4scen_paysimc --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4scen_paysimc --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4scen_paysimc --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4scen_paysimc --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 20 --tag s4scen_paysimc --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4scen_paysimc --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4scen_paysimc --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4scen_paysimc --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4scen_paysimc --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4scen_paysimc --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 21 --tag s4scen_paysimc --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4scen_paysimc --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4scen_paysimc --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4scen_paysimc --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4scen_paysimc --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4scen_paysimc --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 22 --tag s4scen_paysimc --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4scen_paysimc --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4scen_paysimc --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4scen_paysimc --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4scen_paysimc --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4scen_paysimc --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 23 --tag s4scen_paysimc --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4scen_paysimc --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4scen_paysimc --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4scen_paysimc --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4scen_paysimc --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4scen_paysimc --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data paysimc --policy risk --seed 24 --tag s4scen_paysimc --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1

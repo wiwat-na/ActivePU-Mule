@@ -1,0 +1,43 @@
+[label] lic    PU           PASS labels changed: 289350
+[budget] lic    fixed B=100  PASS B=100,100
+[budget] lic    kappa rule   PASS kappa-B would change: M=1254 vs 122010 (label-dependent, retired)
+[label] lic    replay-cleared PASS replay selections == logged selections
+[label] lic    replay-nnPNU-noise PASS replay selections == logged selections
+[hold] lic    PU           PASS AP orig [0.0315, 0.0444, 0.0441] vs perturbed [0.2937, 0.4387, 0.4673]
+[label] lic    cleared      PASS labels changed: 289251
+[hold] lic    cleared      PASS AP orig [0.0246, 0.0392, 0.0584] vs perturbed [0.2935, 0.4373, 0.467]
+[label] lic    nnPU         PASS labels changed: 289358
+[label] lic    nnPNU        PASS labels changed: 289354
+[label] lic    nnPNU-noise  PASS labels changed: 289348
+[label] lic    PU+rule      PASS labels changed: 289270
+[label] lic    cleared+rule PASS labels changed: 289251
+[label] hic    PU           PASS labels changed: 212432
+[budget] hic    fixed B=100  PASS B=100,100
+[budget] hic    kappa rule   PASS kappa-B would change: M=1358 vs 89180 (label-dependent, retired)
+[label] hic    replay-cleared PASS replay selections == logged selections
+[label] hic    replay-nnPNU-noise PASS replay selections == logged selections
+[hold] hic    PU           PASS AP orig [0.0664, 0.0989, 0.1167] vs perturbed [0.2956, 0.4407, 0.4694]
+[label] hic    cleared      PASS labels changed: 212405
+[hold] hic    cleared      PASS AP orig [0.0787, 0.1751, 0.1801] vs perturbed [0.2954, 0.4408, 0.4694]
+[label] hic    nnPU         PASS labels changed: 212407
+[label] hic    nnPNU        PASS labels changed: 212439
+[label] hic    nnPNU-noise  PASS labels changed: 212453
+[label] hic    PU+rule      PASS labels changed: 212487
+[label] hic    cleared+rule PASS labels changed: 212405
+[label] paysimc PU           PASS labels changed: 2391590
+[budget] paysimc fixed B=100  PASS B=100,100
+[budget] paysimc kappa rule   PASS kappa-B would change: M=1939 vs 904818 (label-dependent, retired)
+[label] paysimc replay-cleared PASS replay selections == logged selections
+[label] paysimc replay-nnPNU-noise PASS replay selections == logged selections
+[hold] paysimc PU           PASS AP orig [0.1308, 0.0689, 0.0684] vs perturbed [0.2629, 0.3967, 0.475]
+[label] paysimc cleared      PASS labels changed: 2391512
+[hold] paysimc cleared      PASS AP orig [0.1308, 0.1048, 0.1373] vs perturbed [0.2629, 0.3964, 0.4754]
+[label] paysimc nnPU         PASS labels changed: 2391453
+[label] paysimc nnPNU        PASS labels changed: 2391529
+[label] paysimc nnPNU-noise  PASS labels changed: 2391514
+[label] paysimc PU+rule      PASS labels changed: 2391491
+[label] paysimc cleared+rule PASS labels changed: 2391425
+[prefix] hic    PU           PASS raw rows >= round 12 removed before preprocessing
+[prefix] hic    cleared      PASS raw rows >= round 12 removed before preprocessing
+41/41 PASS
+EXIT 0

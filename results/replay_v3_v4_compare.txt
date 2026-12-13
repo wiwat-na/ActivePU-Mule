@@ -1,0 +1,1 @@
+480/480 replay runs reproduce the protocol-v3 checkpoint AP and precision@B exactly (largest absolute difference 0.00e+00)

@@ -1,6 +1,6 @@
 """Counterfactual leakage test: changing the ground truth of accounts that were never investigated must not change
 any selection. If a policy or learner peeked at labels, the selections would differ."""
-import sys, numpy as np; import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import sys, numpy as np; sys.path.insert(0, "/home/user/p4")
 import sim
 cfg = {**sim.BASE_CFG, "alpha": 0.0, "beta": 0.0, "rho": 0.0}
 for name, T in [("hi", 9), ("elliptic", 14)]:

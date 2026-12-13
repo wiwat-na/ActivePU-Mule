@@ -1,80 +1,89 @@
-# Learning from cleared cases: active PU learning for money-mule detection
+# Learning from cleared investigations under budget constraints
 
-Code, configuration and per-run results for the paper *"Learning from cleared cases: Active positive-unlabeled
-learning for money-mule detection under investigation budgets and delayed feedback"* (submitted to
-Expert Systems with Applications).
+Code, protocol and per-run results for the paper *"Learning from Cleared Investigations under Budget Constraints:
+An Empirical Study of Positive–Unlabeled Learning with Delayed and Noisy Feedback"* (submitted to Expert Systems
+with Applications).
 
-The repository contains a simulator of a bank's investigation unit (per-round budget, delayed and noisy case
-outcomes, external reports), the PU learners (bagging PU with LightGBM; cleared-as-negative variant; random-negative
-control), eight acquisition policies, the leakage test, and the scripts that produce every table and figure.
+The repository contains a simulator of a bank's investigation unit (fixed budget per round, delayed and noisy
+case outcomes, external reports, an event ledger), the PU learners (bagging PU with LightGBM, the
+cleared-as-negative learner and its controls, nnPU/nnPNU and noise-aware nnPNU), the acquisition rules, the
+leakage, prefix, credit and state-transition tests, and the scripts that produce every table and figure.
 
-## Leakage rule
+## Layout
 
-Ground truth (`mule_round`) is held only by `sim.Oracle`, which answers investigations, generates external reports
-and computes evaluation metrics. Learners and policies see features, the transaction graph and the (possibly wrong)
-outcomes that have been returned. `tests/test_leak.py` re-runs every policy after rewriting the labels of all
-accounts it never investigated and checks that every selection is unchanged (`results/leak_test_final.txt`).
+| Path | Content |
+|---|---|
+| repository root | **Study 2** (confirmatory, protocol v4): simulator `sim.py`, job files, analysis, tests, results |
+| `protocol_v4.md`, `results/protocol_v4_manifest.json` | frozen protocol and SHA-256 manifest (with PaySim addendum) |
+| `results/` | raw per-run JSON (with event ledgers) and the derived tables of Study 2 |
+| `tests/` | leakage, raw-prefix, credit and transition tests; `verify_manifest.py` |
+| `study1/` | **Study 1** (exploratory): the earlier code, job files and results, with their own README |
+
+## Ground-truth rule
+
+Ground truth (`mule_round`) is held only by the simulator's oracle, which answers investigations, generates
+external reports and computes evaluation metrics. Learners and acquisition rules see features, the transaction
+graph and the (possibly wrong) outcomes that have been returned. `tests/test_leak_v4.py` rewrites the labels of
+every never-investigated account (and scrambles hold-out labels) and checks that all selections are unchanged
+(`results/leak_test_v4.txt`). No setting was tuned on test-window labels.
 
 ## Setup
 
 ```
-pip install -r requirements.txt
-```
-Then download the public datasets and prepare them as described in [`data/README.md`](data/README.md).
-
-## Running
-
-One simulation:
-```
-python sim.py --data hi --policy risk --seed 0 --tag main --cfg '{"use_cleared": true}' --name hi_riskC
-```
-Options: `--data {paysim,hi,li,elliptic}`, `--policy {risk,unc,randrisk,div,c2al,random,pax}`,
-`--cfg` (JSON overrides of the simulator/learner, e.g. `D`, `beta`, `kappa`, `use_cleared`, `rand_neg`, `naive`),
-`--prm` (JSON PAX hyperparameters `eps`, `lam`, `gamma`, `xpool`), `--t_start/--t_end` (rounds).
-Each run writes `results/<tag>/<name>_s<seed>.json` (per-round log, detections, hold-out AP checkpoints).
-
-All experiments are listed as job files; run them in parallel with
-```
-python runjobs.py jobs/<file>.txt 4
+pip install -r requirements_lock.txt      # Python 3.13
 ```
 
-| Job file | Paper | Content |
-|---|---|---|
-| `jobs_dev*.txt`, `jobs_devC.txt` | Sec. 5.2 | development-window tuning of PAX (seeds 100-102); winners via `pick_dev.py`, `pick_devC.py` |
-| `jobs_main.txt` | Tables 4, 7; Fig. 3 | all policies, standard PU learner, 10 seeds |
-| `jobs_mainC.txt`, `jobs_mainC2.txt` | Tables 4, 7; Fig. 1 | risk-only and PAX with the cleared-as-negative learner, 10 seeds (tag `mainC`) |
-| `jobs_mainCx.txt` | Table 7 | uncertainty and randomized risk with the cleared-as-negative learner, 5 seeds |
-| `jobs_mech.txt` | Tables 5, 6; Figs. 1, 2 | random-negative control; delay/miss grid on HI-Small |
-| `jobs_abl.txt` | Table 8 | one-factor ablations (HI-Small, Elliptic) |
-| (in `jobs_mainC.txt`, `jobs_mainC2.txt`, tag `ablP`) | Table 6; Fig. 2 | delay, miss-rate and budget grid on PaySim, both learners |
-| `jobs_pilot.txt` | - | PaySim pilot (not reported in the paper) |
+The frozen simulator (`sim.py`) uses the absolute root `/home/user/p4`; it is kept byte-identical so that its
+hash matches the manifest. Either clone the repository to that path or link it:
+```
+ln -s "$(pwd)" /home/user/p4
+```
 
-## Analysis
+## Data
+
+Raw data are not redistributed; download them from the original sources (see `data/README.md` for links) and run:
+```
+TIME_INDEX=1            python prep_tx.py paysimc /path/to/PS_20174392719_1491204439457_log.csv
+FX_PAST=1 TIME_INDEX=1  python prep_tx.py hic     /path/to/HI-Small_Trans.csv
+FX_PAST=1 TIME_INDEX=1  python prep_tx.py lic     /path/to/LI-Small_Trans.csv
+python prep_elliptic.py /path/to/elliptic_bitcoin_dataset
+```
+`TIME_INDEX=1` orders accounts by first appearance in time (prefix-stable index); `FX_PAST=1` estimates AMLworld
+exchange rates from the development window (days 1–4) only. Robustness variants: `FULL_RANGE=1` (all days),
+`TRUNC_ROUND=<r>` (raw-prefix test).
+
+## Running Study 2
+
+Always one thread per run (`runjobs.py` sets `OMP_NUM_THREADS=1`); four runs in parallel:
+```
+python runjobs.py jobs_s4_all.txt 4      # all closed-loop arms, grid and scenarios (seeds 20–39)
+python gen_replay_v4.py                  # writes jobs_rp4.txt (frozen-log replays)
+python runjobs.py jobs_rp4.txt 4
+python runjobs.py jobs_rp4b.txt 4        # bagging-learner replays on HI-Small, LI-Small, Elliptic
+```
+Development-window selection: `gen_jobs_v4.py`, `pick_dev4.py` (`results/dev4_*`, `results/devNN_winners.json`).
+Each run writes `results/<tag>/<name>_s<seed>.json` (per-round log, event ledger, credited first discoveries,
+hold-out checkpoints).
+
+## Analysis and checks
 
 ```
-python main_analysis.py main pax          # Table 7 (standard learner), Wilcoxon + Holm
-python main_analysis.py mainC paxC        # cleared-as-negative runs
-python main_analysis.py mainCx uncC
-python cmpC.py                            # learner comparison (Table 4 p-values)
-python abl_analysis.py                    # Table 8
-python mech_analysis.py                   # Tables 5 and 6
-python gen_tables.py; python tables_static.py
-python figs.py; python figs2.py           # figures/
+python rev4_analysis.py          # all Study 2 tables and statistics -> results/rev4_*.csv|txt|json
+python figs_s4.py                # figures
+python ledger_v5.py              # run ledger (results/run_ledger_v5.csv)
+python tests/test_leak_v4.py     # leakage audit
+python tests/test_prefix_v4.py   # raw-prefix test
+python tests/test_credit_v4.py   # credit re-derived from the ledger
+python tests/test_transitions.py # state-transition checks
+python tests/verify_manifest.py  # re-hash the frozen files
 ```
-`results/` contains every per-run JSON used in the paper, so all analysis scripts run without re-simulating.
+`tests/verify_manifest.py` also reports file modification times; after a `git clone` these are the clone time.
+The output recorded before publication is `results/manifest_verification.txt`.
 
-## License
+## Note on file comments
 
-MIT (see `LICENSE`). The datasets keep their original licenses and are not redistributed here.
+Comments in some frozen files (for example `protocol_v4.md`) refer to "revisions" and a "reviewer's report". These were internal pre-submission reviews of this study, not a journal's peer review. The frozen files are kept unchanged so that their hashes match the manifest.
 
-## Revision 1 (December 2026)
+## Licence
 
-Added for the revised manuscript:
-
-- `sim.py`: learner variants (`"learner": "pn"`, `"learner": "pnu_w"`, `"dedup"`, `"n_expiry"`), mechanism controls (`"rand_neg"`, `"risk_match"`, each with a diagnostic `"verified"` flag that uses the oracle), a diagnostic `oracle` policy, `"local_only"` Elliptic features, fixed budgets (`"B"`), and evaluation-only log fields (`nN`, `nN_mule`, `nP_false`, `n_cand`, `sel_pct`). All options default to off; default runs reproduce the original results exactly.
-- `prep_tx.py`: `FX_PAST=1` (exchange rates from the first four days only) and `FULL_RANGE=1` (all days) for the HI-Small-alt robustness dataset.
-- `tests/test_leak_v2.py`: 48-check leakage audit (counterfactual labels for every policy and learner with the external report stream held fixed, plus prefix invariance). Run `NJ=1 python tests/test_leak_v2.py hi` (or `elliptic`, `li`, `paysim`). Output: `results/leak_test_v2.txt`.
-- Jobs: `jobs/jobs_rev2.txt` (revision runs actually executed), `jobs/jobs_hard.txt` (hardness diagnostic). Run with `NJ=1 python runjobs.py jobs/jobs_rev2.txt 4`.
-- Analysis: `rev_analysis.py` (paired effects, bootstrap intervals, exact permutation and sign tests, Holm, TOST), `policy_table.py`, `make_tables_v3.py` (all tables of the revised manuscript), `figs_rev.py` (Figures 1 and 2), `figs2.py` (Figure 3), `ledger.py` (run ledger, Table S1), `supp_tuning.py` (PAX tuning surfaces, Table S3).
-
-Set `NJ=1` when running several simulations in parallel: LightGBM with several threads per process on an oversubscribed machine is many times slower.
+MIT (see `LICENSE`).

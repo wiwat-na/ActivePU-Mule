@@ -1,0 +1,83 @@
+{
+ "hic": {
+  "clr_k": 1000000,
+  "nnpu": {
+   "hidden": 128,
+   "epochs": 50,
+   "lr": 0.0003
+  },
+  "nnpnu": {
+   "hidden": 128,
+   "epochs": 50,
+   "lr": 0.0003,
+   "eta": 0.25
+  },
+  "nnpnu_noise": {
+   "hidden": 128,
+   "epochs": 50,
+   "lr": 0.0003,
+   "eta": 0.25
+  }
+ },
+ "lic": {
+  "clr_k": 1000000,
+  "nnpu": {
+   "hidden": 128,
+   "epochs": 50,
+   "lr": 0.0003
+  },
+  "nnpnu": {
+   "hidden": 128,
+   "epochs": 50,
+   "lr": 0.0003,
+   "eta": 0.25
+  },
+  "nnpnu_noise": {
+   "hidden": 128,
+   "epochs": 50,
+   "lr": 0.0003,
+   "eta": 0.25
+  }
+ },
+ "elliptic": {
+  "clr_k": 1000000,
+  "nnpu": {
+   "hidden": 64,
+   "epochs": 20,
+   "lr": 0.001
+  },
+  "nnpnu": {
+   "hidden": 64,
+   "epochs": 20,
+   "lr": 0.001,
+   "eta": 0.5
+  },
+  "nnpnu_noise": {
+   "hidden": 64,
+   "epochs": 20,
+   "lr": 0.001,
+   "eta": 0.5
+  }
+ },
+ "paysimc": {
+  "clr_k": 1000000,
+  "prior": 0.05,
+  "nnpu": {
+   "hidden": 128,
+   "epochs": 20,
+   "lr": 0.001
+  },
+  "nnpnu": {
+   "hidden": 128,
+   "epochs": 50,
+   "lr": 0.0003,
+   "eta": 0.25
+  },
+  "nnpnu_noise": {
+   "hidden": 128,
+   "epochs": 50,
+   "lr": 0.0003,
+   "eta": 0.25
+  }
+ }
+}

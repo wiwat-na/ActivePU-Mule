@@ -1,0 +1,313 @@
+{
+ "results": [
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "PU",
+   "result": "PASS",
+   "note": "labels changed: 289350"
+  },
+  {
+   "test": "budget",
+   "data": "lic",
+   "learner": "fixed B=100",
+   "result": "PASS",
+   "note": "B=100,100"
+  },
+  {
+   "test": "budget",
+   "data": "lic",
+   "learner": "kappa rule",
+   "result": "PASS",
+   "note": "kappa-B would change: M=1254 vs 122010 (label-dependent, retired)"
+  },
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "replay-cleared",
+   "result": "PASS",
+   "note": "replay selections == logged selections"
+  },
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "replay-nnPNU-noise",
+   "result": "PASS",
+   "note": "replay selections == logged selections"
+  },
+  {
+   "test": "hold",
+   "data": "lic",
+   "learner": "PU",
+   "result": "PASS",
+   "note": "AP orig [0.0315, 0.0444, 0.0441] vs perturbed [0.2937, 0.4387, 0.4673]"
+  },
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "cleared",
+   "result": "PASS",
+   "note": "labels changed: 289251"
+  },
+  {
+   "test": "hold",
+   "data": "lic",
+   "learner": "cleared",
+   "result": "PASS",
+   "note": "AP orig [0.0246, 0.0392, 0.0584] vs perturbed [0.2935, 0.4373, 0.467]"
+  },
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "nnPU",
+   "result": "PASS",
+   "note": "labels changed: 289358"
+  },
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "nnPNU",
+   "result": "PASS",
+   "note": "labels changed: 289354"
+  },
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "nnPNU-noise",
+   "result": "PASS",
+   "note": "labels changed: 289348"
+  },
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "PU+rule",
+   "result": "PASS",
+   "note": "labels changed: 289270"
+  },
+  {
+   "test": "label",
+   "data": "lic",
+   "learner": "cleared+rule",
+   "result": "PASS",
+   "note": "labels changed: 289251"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "PU",
+   "result": "PASS",
+   "note": "labels changed: 212432"
+  },
+  {
+   "test": "budget",
+   "data": "hic",
+   "learner": "fixed B=100",
+   "result": "PASS",
+   "note": "B=100,100"
+  },
+  {
+   "test": "budget",
+   "data": "hic",
+   "learner": "kappa rule",
+   "result": "PASS",
+   "note": "kappa-B would change: M=1358 vs 89180 (label-dependent, retired)"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "replay-cleared",
+   "result": "PASS",
+   "note": "replay selections == logged selections"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "replay-nnPNU-noise",
+   "result": "PASS",
+   "note": "replay selections == logged selections"
+  },
+  {
+   "test": "hold",
+   "data": "hic",
+   "learner": "PU",
+   "result": "PASS",
+   "note": "AP orig [0.0664, 0.0989, 0.1167] vs perturbed [0.2956, 0.4407, 0.4694]"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "cleared",
+   "result": "PASS",
+   "note": "labels changed: 212405"
+  },
+  {
+   "test": "hold",
+   "data": "hic",
+   "learner": "cleared",
+   "result": "PASS",
+   "note": "AP orig [0.0787, 0.1751, 0.1801] vs perturbed [0.2954, 0.4408, 0.4694]"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "nnPU",
+   "result": "PASS",
+   "note": "labels changed: 212407"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "nnPNU",
+   "result": "PASS",
+   "note": "labels changed: 212439"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "nnPNU-noise",
+   "result": "PASS",
+   "note": "labels changed: 212453"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "PU+rule",
+   "result": "PASS",
+   "note": "labels changed: 212487"
+  },
+  {
+   "test": "label",
+   "data": "hic",
+   "learner": "cleared+rule",
+   "result": "PASS",
+   "note": "labels changed: 212405"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "PU",
+   "result": "PASS",
+   "note": "labels changed: 2391590"
+  },
+  {
+   "test": "budget",
+   "data": "paysimc",
+   "learner": "fixed B=100",
+   "result": "PASS",
+   "note": "B=100,100"
+  },
+  {
+   "test": "budget",
+   "data": "paysimc",
+   "learner": "kappa rule",
+   "result": "PASS",
+   "note": "kappa-B would change: M=1939 vs 904818 (label-dependent, retired)"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "replay-cleared",
+   "result": "PASS",
+   "note": "replay selections == logged selections"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "replay-nnPNU-noise",
+   "result": "PASS",
+   "note": "replay selections == logged selections"
+  },
+  {
+   "test": "hold",
+   "data": "paysimc",
+   "learner": "PU",
+   "result": "PASS",
+   "note": "AP orig [0.1308, 0.0689, 0.0684] vs perturbed [0.2629, 0.3967, 0.475]"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "cleared",
+   "result": "PASS",
+   "note": "labels changed: 2391512"
+  },
+  {
+   "test": "hold",
+   "data": "paysimc",
+   "learner": "cleared",
+   "result": "PASS",
+   "note": "AP orig [0.1308, 0.1048, 0.1373] vs perturbed [0.2629, 0.3964, 0.4754]"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "nnPU",
+   "result": "PASS",
+   "note": "labels changed: 2391453"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "nnPNU",
+   "result": "PASS",
+   "note": "labels changed: 2391529"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "nnPNU-noise",
+   "result": "PASS",
+   "note": "labels changed: 2391514"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "PU+rule",
+   "result": "PASS",
+   "note": "labels changed: 2391491"
+  },
+  {
+   "test": "label",
+   "data": "paysimc",
+   "learner": "cleared+rule",
+   "result": "PASS",
+   "note": "labels changed: 2391425"
+  },
+  {
+   "test": "prefix",
+   "data": "hic",
+   "learner": "PU",
+   "result": "PASS",
+   "note": "raw rows >= round 12 removed before preprocessing"
+  },
+  {
+   "test": "prefix",
+   "data": "hic",
+   "learner": "cleared",
+   "result": "PASS",
+   "note": "raw rows >= round 12 removed before preprocessing"
+  }
+ ],
+ "sha256_16": {
+  "sim.py": "c3c9031bc6e6a71c",
+  "prep_tx.py": "0bbe6b47bf8709d4",
+  "tests/test_leak_v4.py": "7ebd129501554b98",
+  "data/lic/acc.parquet": "b5a2ffa37dbeea86",
+  "data/lic/acc_keys.parquet": "3ce394e54dcb354d",
+  "data/lic/meta.json": "6535b3913490d178",
+  "data/lic/tx.parquet": "7ee384bacf16c889",
+  "data/hic/acc.parquet": "9aee3db06d9b1548",
+  "data/hic/acc_keys.parquet": "1160b9f53b5e44de",
+  "data/hic/meta.json": "483f5f424eeac5fa",
+  "data/hic/tx.parquet": "3760bbb9321e8d11",
+  "data/paysimc/acc.parquet": "d6596ed29da87e9c",
+  "data/paysimc/acc_keys.parquet": "4abcae60e81fda5b",
+  "data/paysimc/meta.json": "83db563b68dc2202",
+  "data/paysimc/tx.parquet": "a79a35b01b0cc846",
+  "data/hic_t12/acc.parquet": "a294c40185d022fc",
+  "data/hic_t12/acc_keys.parquet": "ceb87f9f362320fb",
+  "data/hic_t12/meta.json": "dcd70f21677958f5",
+  "data/hic_t12/tx.parquet": "dd497e4a6d0955c2"
+ },
+ "assertions": "v3 invariants asserted every round (sim.simulate, strict=True)"
+}

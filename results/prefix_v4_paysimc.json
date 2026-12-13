@@ -1,0 +1,69 @@
+{
+ "results": [
+  {
+   "test": "data",
+   "data": "paysimc",
+   "cutoff": 15,
+   "learner": "-",
+   "passed": true,
+   "note": "tx, keys and labels of rounds < cutoff identical"
+  },
+  {
+   "test": "run",
+   "data": "paysimc",
+   "cutoff": 15,
+   "learner": "PU",
+   "passed": true,
+   "note": "rounds 10-14: selections equal True, ledger equal True, 211 investigations"
+  },
+  {
+   "test": "run",
+   "data": "paysimc",
+   "cutoff": 15,
+   "learner": "cleared",
+   "passed": true,
+   "note": "rounds 10-14: selections equal True, ledger equal True, 210 investigations"
+  },
+  {
+   "test": "data",
+   "data": "paysimc",
+   "cutoff": 20,
+   "learner": "-",
+   "passed": true,
+   "note": "tx, keys and labels of rounds < cutoff identical"
+  },
+  {
+   "test": "run",
+   "data": "paysimc",
+   "cutoff": 20,
+   "learner": "PU",
+   "passed": true,
+   "note": "rounds 10-19: selections equal True, ledger equal True, 660 investigations"
+  },
+  {
+   "test": "run",
+   "data": "paysimc",
+   "cutoff": 20,
+   "learner": "cleared",
+   "passed": true,
+   "note": "rounds 10-19: selections equal True, ledger equal True, 670 investigations"
+  }
+ ],
+ "sha256_16": {
+  "sim.py": "c3c9031bc6e6a71c",
+  "prep_tx.py": "0bbe6b47bf8709d4",
+  "tests/test_prefix_v4.py": "ab0a68556ca4b45f",
+  "data/paysimc/acc.parquet": "d6596ed29da87e9c",
+  "data/paysimc/acc_keys.parquet": "4abcae60e81fda5b",
+  "data/paysimc/meta.json": "83db563b68dc2202",
+  "data/paysimc/tx.parquet": "a79a35b01b0cc846",
+  "data/paysimc_t15/acc.parquet": "b2707320d2d6c04f",
+  "data/paysimc_t15/acc_keys.parquet": "cb43b54850919a76",
+  "data/paysimc_t15/meta.json": "0995d5de70d31580",
+  "data/paysimc_t15/tx.parquet": "e60e16279cb7d118",
+  "data/paysimc_t20/acc.parquet": "0929ae91cf8995dc",
+  "data/paysimc_t20/acc_keys.parquet": "e35731c15f52d9b0",
+  "data/paysimc_t20/meta.json": "d3485f27777c9e37",
+  "data/paysimc_t20/tx.parquet": "a7e593ad62b645d7"
+ }
+}

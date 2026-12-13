@@ -1,0 +1,180 @@
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4grid_hic --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4grid_hic --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4grid_hic --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4grid_hic --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name pu_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name cleared_b0_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name pu_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name cleared_b0_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name pu_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name cleared_b0.1_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name pu_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name cleared_b0.3_B50 --cfg '{"v3": true, "v4": true, "B": 50, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name pu_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4grid_hic --name cleared_b0.3_B100 --cfg '{"v3": true, "v4": true, "B": 100, "beta": 0.3, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4scen_hic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4scen_hic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4scen_hic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4scen_hic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4scen_hic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 20 --tag s4scen_hic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4scen_hic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4scen_hic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4scen_hic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4scen_hic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4scen_hic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 21 --tag s4scen_hic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4scen_hic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4scen_hic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4scen_hic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4scen_hic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4scen_hic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 22 --tag s4scen_hic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4scen_hic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4scen_hic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4scen_hic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4scen_hic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4scen_hic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 23 --tag s4scen_hic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4scen_hic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4scen_hic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4scen_hic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4scen_hic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4scen_hic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data hic --policy risk --seed 24 --tag s4scen_hic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 20 --tag s4scen_lic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 20 --tag s4scen_lic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 20 --tag s4scen_lic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 20 --tag s4scen_lic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 20 --tag s4scen_lic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 20 --tag s4scen_lic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 21 --tag s4scen_lic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 21 --tag s4scen_lic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 21 --tag s4scen_lic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 21 --tag s4scen_lic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 21 --tag s4scen_lic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 21 --tag s4scen_lic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 22 --tag s4scen_lic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 22 --tag s4scen_lic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 22 --tag s4scen_lic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 22 --tag s4scen_lic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 22 --tag s4scen_lic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 22 --tag s4scen_lic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 23 --tag s4scen_lic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 23 --tag s4scen_lic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 23 --tag s4scen_lic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 23 --tag s4scen_lic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 23 --tag s4scen_lic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 23 --tag s4scen_lic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 24 --tag s4scen_lic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 24 --tag s4scen_lic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 24 --tag s4scen_lic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 24 --tag s4scen_lic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 24 --tag s4scen_lic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data lic --policy risk --seed 24 --tag s4scen_lic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 20 --tag s4scen_elliptic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 20 --tag s4scen_elliptic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 20 --tag s4scen_elliptic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 20 --tag s4scen_elliptic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 20 --tag s4scen_elliptic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 20 --tag s4scen_elliptic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 21 --tag s4scen_elliptic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 21 --tag s4scen_elliptic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 21 --tag s4scen_elliptic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 21 --tag s4scen_elliptic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 21 --tag s4scen_elliptic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 21 --tag s4scen_elliptic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 22 --tag s4scen_elliptic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 22 --tag s4scen_elliptic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 22 --tag s4scen_elliptic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 22 --tag s4scen_elliptic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 22 --tag s4scen_elliptic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 22 --tag s4scen_elliptic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 23 --tag s4scen_elliptic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 23 --tag s4scen_elliptic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 23 --tag s4scen_elliptic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 23 --tag s4scen_elliptic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 23 --tag s4scen_elliptic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 23 --tag s4scen_elliptic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 24 --tag s4scen_elliptic --name pu_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25]}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 24 --tag s4scen_elliptic --name cleared_bhet --cfg '{"v3": true, "v4": true, "B": 100, "beta_het": [0.05, 0.25], "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 24 --tag s4scen_elliptic --name pu_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 24 --tag s4scen_elliptic --name cleared_work --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 24 --tag s4scen_elliptic --name pu_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1}' > /dev/null 2>&1
+python3 sim.py --data elliptic --policy risk --seed 24 --tag s4scen_elliptic --name cleared_work1 --cfg '{"v3": true, "v4": true, "B": 100, "workload": true, "workload_k": 1, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 20 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 20 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 20 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 20 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 21 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 21 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 21 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 21 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 22 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 22 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 22 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 22 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 23 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 23 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 23 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 23 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 24 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 24 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 24 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 24 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 25 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 25 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 25 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 25 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 26 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 26 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 26 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 26 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 27 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 27 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 27 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 27 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 28 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 28 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 28 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 28 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 29 --tag s4fx_hicfx11 --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hic_fx11 --policy risk --seed 29 --tag s4fx_hicfx11 --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 29 --tag s4fx_hicfull --name pu --cfg '{"v3": true, "v4": true, "B": 100}' > /dev/null 2>&1
+python3 sim.py --data hicfull --policy risk --seed 29 --tag s4fx_hicfull --name cleared --cfg '{"v3": true, "v4": true, "B": 100, "use_cleared": true}' > /dev/null 2>&1

@@ -1,0 +1,157 @@
+{
+ "results": [
+  {
+   "test": "data",
+   "data": "hic",
+   "cutoff": 10,
+   "learner": "-",
+   "passed": true,
+   "note": "tx, keys and labels of rounds < cutoff identical"
+  },
+  {
+   "test": "run",
+   "data": "hic",
+   "cutoff": 10,
+   "learner": "PU",
+   "passed": true,
+   "note": "rounds 8-9: selections equal True, ledger equal True, 39 investigations"
+  },
+  {
+   "test": "run",
+   "data": "hic",
+   "cutoff": 10,
+   "learner": "cleared",
+   "passed": true,
+   "note": "rounds 8-9: selections equal True, ledger equal True, 39 investigations"
+  },
+  {
+   "test": "data",
+   "data": "hic",
+   "cutoff": 12,
+   "learner": "-",
+   "passed": true,
+   "note": "tx, keys and labels of rounds < cutoff identical"
+  },
+  {
+   "test": "run",
+   "data": "hic",
+   "cutoff": 12,
+   "learner": "PU",
+   "passed": true,
+   "note": "rounds 8-11: selections equal True, ledger equal True, 132 investigations"
+  },
+  {
+   "test": "run",
+   "data": "hic",
+   "cutoff": 12,
+   "learner": "cleared",
+   "passed": true,
+   "note": "rounds 8-11: selections equal True, ledger equal True, 141 investigations"
+  },
+  {
+   "test": "data",
+   "data": "hic",
+   "cutoff": 16,
+   "learner": "-",
+   "passed": true,
+   "note": "tx, keys and labels of rounds < cutoff identical"
+  },
+  {
+   "test": "run",
+   "data": "hic",
+   "cutoff": 16,
+   "learner": "PU",
+   "passed": true,
+   "note": "rounds 8-15: selections equal True, ledger equal True, 468 investigations"
+  },
+  {
+   "test": "run",
+   "data": "hic",
+   "cutoff": 16,
+   "learner": "cleared",
+   "passed": true,
+   "note": "rounds 8-15: selections equal True, ledger equal True, 471 investigations"
+  },
+  {
+   "test": "data",
+   "data": "lic",
+   "cutoff": 10,
+   "learner": "-",
+   "passed": true,
+   "note": "tx, keys and labels of rounds < cutoff identical"
+  },
+  {
+   "test": "run",
+   "data": "lic",
+   "cutoff": 10,
+   "learner": "PU",
+   "passed": true,
+   "note": "rounds 8-9: selections equal True, ledger equal True, 31 investigations"
+  },
+  {
+   "test": "run",
+   "data": "lic",
+   "cutoff": 10,
+   "learner": "cleared",
+   "passed": true,
+   "note": "rounds 8-9: selections equal True, ledger equal True, 31 investigations"
+  },
+  {
+   "test": "data",
+   "data": "lic",
+   "cutoff": 14,
+   "learner": "-",
+   "passed": true,
+   "note": "tx, keys and labels of rounds < cutoff identical"
+  },
+  {
+   "test": "run",
+   "data": "lic",
+   "cutoff": 14,
+   "learner": "PU",
+   "passed": true,
+   "note": "rounds 8-13: selections equal True, ledger equal True, 306 investigations"
+  },
+  {
+   "test": "run",
+   "data": "lic",
+   "cutoff": 14,
+   "learner": "cleared",
+   "passed": true,
+   "note": "rounds 8-13: selections equal True, ledger equal True, 298 investigations"
+  }
+ ],
+ "sha256_16": {
+  "sim.py": "c3c9031bc6e6a71c",
+  "prep_tx.py": "0bbe6b47bf8709d4",
+  "tests/test_prefix_v4.py": "ab0a68556ca4b45f",
+  "data/hic/acc.parquet": "9aee3db06d9b1548",
+  "data/hic/acc_keys.parquet": "1160b9f53b5e44de",
+  "data/hic/meta.json": "483f5f424eeac5fa",
+  "data/hic/tx.parquet": "3760bbb9321e8d11",
+  "data/hic_t10/acc.parquet": "2efc641e0b338185",
+  "data/hic_t10/acc_keys.parquet": "496d0c8e55b80fb9",
+  "data/hic_t10/meta.json": "dfab7904f3ddb958",
+  "data/hic_t10/tx.parquet": "ec8e7cc7742d0bfa",
+  "data/hic_t12/acc.parquet": "a294c40185d022fc",
+  "data/hic_t12/acc_keys.parquet": "ceb87f9f362320fb",
+  "data/hic_t12/meta.json": "dcd70f21677958f5",
+  "data/hic_t12/tx.parquet": "dd497e4a6d0955c2",
+  "data/hic_t16/acc.parquet": "2d9dfad41cb95eb4",
+  "data/hic_t16/acc_keys.parquet": "f21042570e01e9e7",
+  "data/hic_t16/meta.json": "57831da769cfba62",
+  "data/hic_t16/tx.parquet": "41a71ed99daa6efb",
+  "data/lic/acc.parquet": "b5a2ffa37dbeea86",
+  "data/lic/acc_keys.parquet": "3ce394e54dcb354d",
+  "data/lic/meta.json": "6535b3913490d178",
+  "data/lic/tx.parquet": "7ee384bacf16c889",
+  "data/lic_t10/acc.parquet": "ab3f2f68c0f6bbbe",
+  "data/lic_t10/acc_keys.parquet": "838ee71d0b1927cc",
+  "data/lic_t10/meta.json": "bed970aedcb9c565",
+  "data/lic_t10/tx.parquet": "5a4ce9e6cd94075f",
+  "data/lic_t14/acc.parquet": "407c2c1b5ecc077c",
+  "data/lic_t14/acc_keys.parquet": "f5ca3fbe495afe76",
+  "data/lic_t14/meta.json": "1429e3048a07e7a0",
+  "data/lic_t14/tx.parquet": "27ce3a567144f9ce"
+ }
+}

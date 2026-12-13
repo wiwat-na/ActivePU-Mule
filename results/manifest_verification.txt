@@ -1,0 +1,19 @@
+freeze    MATCH      protocol_v4.md
+freeze    MATCH      sim.py
+freeze    MATCH      prep_tx.py
+freeze    MATCH      gen_jobs_v4.py
+freeze    MATCH      pick_dev4.py
+freeze    SUPERSEDED results/dev4_winners.json
+freeze    MATCH      results/devNN_winners.json
+freeze    MATCH      jobs_s4main_hic_lic_elliptic.txt
+freeze    MATCH      jobs_s4rest_hic_lic_elliptic.txt
+freeze    MATCH      tests/test_credit_v4.py
+freeze    MATCH      tests/test_prefix_v4.py
+addendum  MATCH      results/dev4_winners.json
+addendum  MATCH      jobs_s4main_paysimc.txt
+addendum  MATCH      jobs_s4rest_paysimc.txt
+addendum  MATCH      jobs_s4_all.txt
+addendum  MATCH      sim.py
+addendum  MATCH      gen_jobs_v4.py
+freeze at 2026-12-12T02:27:07 UTC; addendum at 2026-12-12T02:48:00+00:00; earliest Study 2 test-window result file written 2026-12-12T02:28:41 UTC (1364 files)
+A file marked SUPERSEDED in the freeze block must MATCH in the addendum block (the addendum replaced it before any PaySim run).

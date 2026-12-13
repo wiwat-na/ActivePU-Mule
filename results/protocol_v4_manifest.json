@@ -1,0 +1,29 @@
+{
+ "frozen_at_utc": "2026-12-12T02:27:07",
+ "note": "written before launching any v4 test-window run; paysimc job files added after its development runs (same rules)",
+ "sha256": {
+  "protocol_v4.md": "34ef4536bea759b46f561db1a9ad73a102131b09ccda99e5d20ade5a7729f9e3",
+  "sim.py": "c3c9031bc6e6a71cd93f261898522713f04db8780d4586bd4037fdf1e7e6d75f",
+  "prep_tx.py": "0bbe6b47bf8709d4b63d19f4b3c211ad73249b71d5b5e36ca0a20fea19cf6a6e",
+  "gen_jobs_v4.py": "6abfd003da136c1802518cdfe3ad12968b18e474c3dd525e913d3e3a5a24a224",
+  "pick_dev4.py": "ede292f1f13e2ba89252f3532ace8760dc04419b8e45813bc5270e77a3ba8d9d",
+  "results/dev4_winners.json": "892f0da824d57096af6aca65b384b8ca67eada20a0376444f8dca2a1af5f9abc",
+  "results/devNN_winners.json": "ef4e41bcfb93c1e5acc0d3592fbb040898feb0888c239099bc87aa81812b0b56",
+  "jobs_s4main_hic_lic_elliptic.txt": "299fd1e4606ccdbba9a4194669652fb0945b0aab11035db2ed461f41b976eb0e",
+  "jobs_s4rest_hic_lic_elliptic.txt": "181fc492807f8f5058bb1037774ba33a82972b1f4afad3f9ad681a2b399cf3d4",
+  "tests/test_credit_v4.py": "ee39da49dc4f7e5a9f02c41ee718ff3bf8b342a0dbb41b8c4fdceac62bec257f",
+  "tests/test_prefix_v4.py": "ab0a68556ca4b45f052bd1573960795bbbcc9ffc2dc2865abf9cfb7bbe75726a"
+ },
+ "addendum_paysimc": {
+  "at_utc": "2026-12-12T02:48:00+00:00",
+  "note": "paysimc development choices and job files, before any paysimc test-window run; sim.py unchanged",
+  "sha256": {
+   "results/dev4_winners.json": "cd9c087e614b28b55236d13880b39cd4fa8eeff7d8e7887b594e15294d1b7bfa",
+   "jobs_s4main_paysimc.txt": "d844e40ac4daeee88723165c9fc3f9c4ea4e637d7d35a4f42b6c6ed2568398cd",
+   "jobs_s4rest_paysimc.txt": "c606003d95ffe18679f4e1d383610d5a8ec403db5cee4eb3bdbe97e93892ac94",
+   "jobs_s4_all.txt": "112434df0d251f1cf86c0f38803d5f8f0a9d0bd6cb2404ad04ccb7c193c9f0eb",
+   "sim.py": "c3c9031bc6e6a71cd93f261898522713f04db8780d4586bd4037fdf1e7e6d75f",
+   "gen_jobs_v4.py": "6abfd003da136c1802518cdfe3ad12968b18e474c3dd525e913d3e3a5a24a224"
+  }
+ }
+}

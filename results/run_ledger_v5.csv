@@ -1,0 +1,809 @@
+study,purpose,tag,run,n,seeds
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.1_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.1_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.1_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.1_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.2_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.2_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.2_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.2_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.3_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.3_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.3_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x10_e0.3_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.1_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.1_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.1_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.1_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.2_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.2_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.2_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.2_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.3_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.3_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.3_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,pax_x3_e0.3_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_paysim,paysim_risk,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,hi_risk,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.1_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.1_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.1_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.1_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.2_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.2_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.2_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.2_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.3_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.3_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.3_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x10_e0.3_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.1_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.1_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.1_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.1_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.2_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.2_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.2_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.2_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.3_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.3_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.3_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_hi,pax_x3_e0.3_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,li_risk,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.1_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.1_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.1_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.1_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.2_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.2_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.2_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.2_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.3_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.3_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.3_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x10_e0.3_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.1_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.1_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.1_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.1_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.2_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.2_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.2_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.2_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.3_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.3_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.3_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_li,pax_x3_e0.3_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,elliptic_risk,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.1_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.1_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.1_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.1_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.2_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.2_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.2_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.2_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.3_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.3_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.3_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x10_e0.3_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.1_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.1_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.1_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.1_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.2_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.2_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.2_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.2_l1,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.3_l0,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.3_l0.25,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.3_l0.5,3,100-102
+Study 1,Dev tuning (standard PU),dev_elliptic,pax_x3_e0.3_l1,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0.1_l0.25_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0.1_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0.1_l0_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0.1_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0.3_l0.25_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0.3_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0.3_l0_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0.3_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_paysim,pax_e0_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0.1_l0.25_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0.1_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0.1_l0_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0.1_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0.3_l0.25_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0.3_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0.3_l0_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0.3_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_hi,pax_e0_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0.1_l0.25_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0.1_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0.1_l0_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0.1_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0.3_l0.25_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0.3_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0.3_l0_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0.3_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_li,pax_e0_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0.1_l0.25_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0.1_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0.1_l0_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0.1_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0.3_l0.25_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0.3_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0.3_l0_x10,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0.3_l0_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0_l0.25_x3,3,100-102
+Study 1,Dev tuning (cleared),devC_elliptic,pax_e0_l0_x3,3,100-102
+Study 1,PaySim pilot,pilot,paysim_c2al,3,0-2
+Study 1,PaySim pilot,pilot,paysim_div,3,0-2
+Study 1,PaySim pilot,pilot,paysim_pax,3,0-2
+Study 1,PaySim pilot,pilot,paysim_paxG,3,0-2
+Study 1,PaySim pilot,pilot,paysim_random,3,0-2
+Study 1,PaySim pilot,pilot,paysim_randrisk,3,0-2
+Study 1,PaySim pilot,pilot,paysim_risk,3,0-2
+Study 1,PaySim pilot,pilot,paysim_unc,3,0-2
+Study 1,Main policies (standard PU),main,elliptic_c2al,10,0-9
+Study 1,Main policies (standard PU),main,elliptic_div,10,0-9
+Study 1,Main policies (standard PU),main,elliptic_paxOwn,10,0-9
+Study 1,Main policies (standard PU),main,elliptic_paxTr,10,0-9
+Study 1,Main policies (standard PU),main,elliptic_random,10,0-9
+Study 1,Main policies (standard PU),main,elliptic_randrisk,10,0-9
+Study 1,Main policies (standard PU),main,elliptic_risk,10,0-9
+Study 1,Main policies (standard PU),main,elliptic_unc,10,0-9
+Study 1,Main policies (standard PU),main,hi_c2al,10,0-9
+Study 1,Main policies (standard PU),main,hi_div,10,0-9
+Study 1,Main policies (standard PU),main,hi_paxOwn,10,0-9
+Study 1,Main policies (standard PU),main,hi_paxTr,10,0-9
+Study 1,Main policies (standard PU),main,hi_random,10,0-9
+Study 1,Main policies (standard PU),main,hi_randrisk,10,0-9
+Study 1,Main policies (standard PU),main,hi_risk,10,0-9
+Study 1,Main policies (standard PU),main,hi_unc,10,0-9
+Study 1,Main policies (standard PU),main,li_c2al,10,0-9
+Study 1,Main policies (standard PU),main,li_div,10,0-9
+Study 1,Main policies (standard PU),main,li_paxOwn,10,0-9
+Study 1,Main policies (standard PU),main,li_paxTr,10,0-9
+Study 1,Main policies (standard PU),main,li_random,10,0-9
+Study 1,Main policies (standard PU),main,li_randrisk,10,0-9
+Study 1,Main policies (standard PU),main,li_risk,10,0-9
+Study 1,Main policies (standard PU),main,li_unc,10,0-9
+Study 1,Main policies (standard PU),main,paysim_c2al,10,0-9
+Study 1,Main policies (standard PU),main,paysim_div,10,0-9
+Study 1,Main policies (standard PU),main,paysim_paxOwn,10,0-9
+Study 1,Main policies (standard PU),main,paysim_random,10,0-9
+Study 1,Main policies (standard PU),main,paysim_randrisk,10,0-9
+Study 1,Main policies (standard PU),main,paysim_risk,10,0-9
+Study 1,Main policies (standard PU),main,paysim_unc,10,0-9
+Study 1,Main policies (cleared),mainC,elliptic_paxC,10,0-9
+Study 1,Main policies (cleared),mainC,elliptic_riskC,10,0-9
+Study 1,Main policies (cleared),mainC,hi_paxC,10,0-9
+Study 1,Main policies (cleared),mainC,hi_riskC,10,0-9
+Study 1,Main policies (cleared),mainC,li_paxC,10,0-9
+Study 1,Main policies (cleared),mainC,li_riskC,10,0-9
+Study 1,Main policies (cleared),mainC,paysim_riskC,10,0-9
+Study 1,Exploration policies (cleared),mainCx,elliptic_randriskC,5,0-4
+Study 1,Exploration policies (cleared),mainCx,elliptic_uncC,5,0-4
+Study 1,Exploration policies (cleared),mainCx,hi_randriskC,5,0-4
+Study 1,Exploration policies (cleared),mainCx,hi_uncC,5,0-4
+Study 1,Exploration policies (cleared),mainCx,li_randriskC,5,0-4
+Study 1,Exploration policies (cleared),mainCx,li_uncC,5,0-4
+Study 1,Exploration policies (cleared),mainCx,paysim_randriskC,5,0-4
+Study 1,Exploration policies (cleared),mainCx,paysim_uncC,5,0-4
+Study 1,C2AL (cleared),mainCx2,elliptic_c2alC,5,0-4
+Study 1,C2AL (cleared),mainCx2,hi_c2alC,5,0-4
+Study 1,C2AL (cleared),mainCx2,li_c2alC,5,0-4
+Study 1,C2AL (cleared),mainCx2,paysim_c2alC,5,0-4
+Study 1,"Headline extension, seeds 10-19",main30,elliptic_risk,10,10-19
+Study 1,"Headline extension, seeds 10-19",main30,elliptic_riskC,10,10-19
+Study 1,"Headline extension, seeds 10-19",main30,hi_risk,10,10-19
+Study 1,"Headline extension, seeds 10-19",main30,hi_riskC,10,10-19
+Study 1,"Headline extension, seeds 10-19",main30,li_risk,10,10-19
+Study 1,"Headline extension, seeds 10-19",main30,li_riskC,10,10-19
+Study 1,"Headline extension, seeds 10-19",main30,paysim_risk,10,10-19
+Study 1,"Headline extension, seeds 10-19",main30,paysim_riskC,10,10-19
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_paxAbl_eps0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_paxAbl_eps0.5,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_paxAbl_gamma0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_paxAbl_lam0.5,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_paxAbl_nodiv,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_paxAbl_xglobal,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_D0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_D1,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_D7,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_beta0.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_beta0.3,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_cleared,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_kappa0.25,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_kappa1.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_kappa2.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_pax_naive,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_D0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_D1,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_D7,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_beta0.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_beta0.3,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_cleared,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_kappa0.25,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_kappa1.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_kappa2.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_risk_naive,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_unc_D0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_unc_D1,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_unc_D7,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_unc_beta0.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_unc_beta0.3,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_unc_kappa0.25,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_unc_kappa1.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,elliptic_unc_kappa2.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_paxAbl_eps0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_paxAbl_eps0.5,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_paxAbl_gamma0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_paxAbl_lam0.5,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_paxAbl_nodiv,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_paxAbl_xglobal,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_D0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_D1,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_D7,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_beta0.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_beta0.3,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_cleared,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_kappa0.25,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_kappa1.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_kappa2.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_pax_naive,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_D0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_D1,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_D7,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_beta0.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_beta0.3,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_cleared,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_kappa0.25,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_kappa1.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_kappa2.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_risk_naive,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_unc_D0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_unc_D1,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_unc_D7,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_unc_beta0.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_unc_beta0.3,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_unc_kappa0.25,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_unc_kappa1.0,5,0-4
+Study 1,"Ablations (HI, Elliptic)",abl,hi_unc_kappa2.0,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_riskC_D0,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_riskC_D1,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_riskC_D7,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_riskC_beta0.0,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_riskC_beta0.3,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_riskC_kappa0.25,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_riskC_kappa1.0,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_riskC_kappa2.0,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_risk_D0,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_risk_D1,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_risk_D7,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_risk_beta0.0,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_risk_beta0.3,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_risk_kappa0.25,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_risk_kappa1.0,5,0-4
+Study 1,Sensitivity grid (PaySim),ablP,paysim_risk_kappa2.0,5,0-4
+Study 1,"Mechanism: random negatives, D/beta grid (HI)",mech,hi_riskC_D0,5,0-4
+Study 1,"Mechanism: random negatives, D/beta grid (HI)",mech,hi_riskC_D1,5,0-4
+Study 1,"Mechanism: random negatives, D/beta grid (HI)",mech,hi_riskC_D7,5,0-4
+Study 1,"Mechanism: random negatives, D/beta grid (HI)",mech,hi_riskC_beta0.0,5,0-4
+Study 1,"Mechanism: random negatives, D/beta grid (HI)",mech,hi_riskC_beta0.3,5,0-4
+Study 1,"Mechanism: random negatives, D/beta grid (HI)",mech,hi_riskRN,5,0-4
+Study 1,"Mechanism: random negatives, D/beta grid (HI)",mech,li_riskRN,5,0-4
+Study 1,"Mechanism: random negatives, D/beta grid (HI)",mech,paysim_riskRN,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,hi_riskRM,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,hi_riskRMv,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,hi_riskRNv,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,li_riskRM,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,li_riskRMv,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,li_riskRNv,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,paysim_riskRM,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,paysim_riskRMv,5,0-4
+Study 1,Mechanism: verified and risk-matched controls,mech2,paysim_riskRNv,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,elliptic_riskCdedup,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,elliptic_riskPN,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,elliptic_riskPNUw,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,hi_riskCdedup,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,hi_riskPN,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,hi_riskPNUw,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,li_riskCdedup,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,li_riskPN,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,li_riskPNUw,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,paysim_riskCdedup,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,paysim_riskPN,5,0-4
+Study 1,"Learner variants (PN, weighted PNU, dedup)",base2,paysim_riskPNUw,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,elliptic_riskC_B100,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,elliptic_riskC_B50,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,elliptic_risk_B100,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,elliptic_risk_B50,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,hi_riskC_B100,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,hi_riskC_B50,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,hi_risk_B100,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,hi_risk_B50,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,li_riskC_B100,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,li_riskC_B50,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,li_risk_B100,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,li_risk_B50,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,paysim_riskC_B100,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,paysim_riskC_B50,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,paysim_risk_B100,5,0-4
+Study 1,"Fixed budgets B=50,100",budget,paysim_risk_B50,5,0-4
+Study 1,Oracle-guided reference (diagnostic),oracle,elliptic_oracle,5,0-4
+Study 1,Oracle-guided reference (diagnostic),oracle,hi_oracle,5,0-4
+Study 1,Oracle-guided reference (diagnostic),oracle,li_oracle,5,0-4
+Study 1,Oracle-guided reference (diagnostic),oracle,paysim_oracle,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,elliptic_riskC_exp5,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,elliptic_riskC_local,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,elliptic_risk_local,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,hi_riskC_a02,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,hi_riskC_exp5,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,hi_risk_a02,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,hialt_risk,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,hialt_riskC,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,li_riskC_exp5,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,paysim_riskC_a02,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,paysim_riskC_exp5,5,0-4
+Study 1,"Robustness (local features, past-only FX, alpha, expiry)",robust,paysim_risk_a02,5,0-4
+Study 1,Hardness diagnostic (selection percentiles),hard,elliptic_randriskC,1,0-0
+Study 1,Hardness diagnostic (selection percentiles),hard,elliptic_uncC,1,0-0
+Study 1,Hardness diagnostic (selection percentiles),hard,hi_randriskC,1,0-0
+Study 1,Hardness diagnostic (selection percentiles),hard,hi_uncC,1,0-0
+Study 1,Hardness diagnostic (selection percentiles),hard,li_randriskC,1,0-0
+Study 1,Hardness diagnostic (selection percentiles),hard,li_uncC,1,0-0
+Study 1,Hardness diagnostic (selection percentiles),hard,paysim_randriskC,1,0-0
+Study 1,Hardness diagnostic (selection percentiles),hard,paysim_uncC,1,0-0
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_paysim,nnpu_p0.002,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_paysim,nnpu_p0.01,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_paysim,nnpu_p0.05,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_hic,nnpu_p0.002,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_hic,nnpu_p0.01,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_hic,nnpu_p0.05,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_lic,nnpu_p0.002,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_lic,nnpu_p0.01,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_lic,nnpu_p0.05,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_elliptic,nnpu_p0.002,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_elliptic,nnpu_p0.01,3,100-102
+Study 2,"Study 2 / v3: dev tuning of class prior (kept for HI, LI, Elliptic)",devNN_elliptic,nnpu_p0.05,3,100-102
+Superseded (protocol v3),Superseded v3: closed loop,s2_paysim,cleared,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_paysim,nnpnu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_paysim,nnpnu_noise,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_paysim,nnpu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_paysim,nnpu_oraclepi,5,20-24
+Superseded (protocol v3),Superseded v3: closed loop,s2_paysim,oracle_cleared,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_paysim,pu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_hic,cleared,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_hic,nnpnu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_hic,nnpnu_noise,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_hic,nnpu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_hic,nnpu_oraclepi,5,20-24
+Superseded (protocol v3),Superseded v3: closed loop,s2_hic,oracle_cleared,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_hic,pu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_lic,cleared,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_lic,nnpnu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_lic,nnpnu_noise,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_lic,nnpu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_lic,nnpu_oraclepi,5,20-24
+Superseded (protocol v3),Superseded v3: closed loop,s2_lic,oracle_cleared,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_lic,pu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_elliptic,cleared,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_elliptic,nnpnu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_elliptic,nnpnu_noise,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_elliptic,nnpu,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_elliptic,nnpu_oraclepi,5,20-24
+Superseded (protocol v3),Superseded v3: closed loop,s2_elliptic,oracle_cleared,20,20-39
+Superseded (protocol v3),Superseded v3: closed loop,s2_elliptic,pu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,cleared,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,nnpnu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,nnpnu_noise,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,nnpu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,pnuw25,10,20-29
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,pnuw50,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,pnuw75,10,20-29
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,pu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,rm,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,rmv,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,rn,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_paysim,rnv,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,cleared,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,nnpnu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,nnpnu_noise,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,nnpu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,pnuw25,10,20-29
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,pnuw50,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,pnuw75,10,20-29
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,pu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,rm,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,rmv,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,rn,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_hic,rnv,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,cleared,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,nnpnu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,nnpnu_noise,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,nnpu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,pnuw25,10,20-29
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,pnuw50,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,pnuw75,10,20-29
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,pu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,rm,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,rmv,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,rn,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_lic,rnv,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,cleared,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,nnpnu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,nnpnu_noise,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,nnpu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,pnuw25,10,20-29
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,pnuw50,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,pnuw75,10,20-29
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,pu,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,rm,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,rmv,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,rn,20,20-39
+Superseded (protocol v3),Superseded v3: frozen-log replay,rp_elliptic,rnv,20,20-39
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,cleared_b0.1_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,cleared_b0.3_B100,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,cleared_b0.3_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,cleared_b0_B100,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,cleared_b0_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,pu_b0.1_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,pu_b0.3_B100,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,pu_b0.3_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,pu_b0_B100,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_paysim,pu_b0_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,cleared_b0.1_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,cleared_b0.3_B100,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,cleared_b0.3_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,cleared_b0_B100,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,cleared_b0_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,pu_b0.1_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,pu_b0.3_B100,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,pu_b0.3_B50,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,pu_b0_B100,5,20-24
+Superseded (protocol v3),Superseded v3: beta x B grid,grid_hic,pu_b0_B50,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_paysim,cleared_bhet,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_paysim,cleared_work,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_paysim,cleared_work1,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_paysim,pu_bhet,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_paysim,pu_work,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_paysim,pu_work1,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_hic,cleared_bhet,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_hic,cleared_work,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_hic,cleared_work1,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_hic,pu_bhet,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_hic,pu_work,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_hic,pu_work1,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_lic,cleared_bhet,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_lic,cleared_work,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_lic,cleared_work1,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_lic,pu_bhet,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_lic,pu_work,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_lic,pu_work1,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_elliptic,cleared_bhet,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_elliptic,cleared_work,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_elliptic,cleared_work1,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_elliptic,pu_bhet,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_elliptic,pu_work,5,20-24
+Superseded (protocol v3),Superseded v3: scenarios,scen_elliptic,pu_work1,5,20-24
+Superseded (protocol v3),Superseded v3: FX isolation,fx_hi,cleared,10,20-29
+Superseded (protocol v3),Superseded v3: FX isolation,fx_hi,pu,10,20-29
+Superseded (protocol v3),Superseded v3: full horizon,fx_hicfull,cleared,10,20-29
+Superseded (protocol v3),Superseded v3: full horizon,fx_hicfull,pu,10,20-29
+Study 2,Study 2: dev tuning of class prior (PaySim rebuilt),devNN_paysimc,nnpu_p0.002,3,100-102
+Study 2,Study 2: dev tuning of class prior (PaySim rebuilt),devNN_paysimc,nnpu_p0.01,3,100-102
+Study 2,Study 2: dev tuning of class prior (PaySim rebuilt),devNN_paysimc,nnpu_p0.05,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_paysimc,clr_k1,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_paysimc,clr_k10,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_paysimc,clr_k1000000,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_paysimc,clr_k3,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_paysimc,clr_none,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_hic,clr_k1,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_hic,clr_k10,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_hic,clr_k1000000,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_hic,clr_k3,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_hic,clr_none,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_lic,clr_k1,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_lic,clr_k10,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_lic,clr_k1000000,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_lic,clr_k3,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_lic,clr_none,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_elliptic,clr_k1,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_elliptic,clr_k10,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_elliptic,clr_k1000000,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_elliptic,clr_k3,3,100-102
+Study 2,Study 2: dev choice of clearance-aware k,dev4clr_elliptic,clr_none,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h128_e20_lr0.0003_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h128_e20_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h128_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h128_e50_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h128_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h32_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h32_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h64_e20_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h64_e20_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h64_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h64_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_h64_e50_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h128_e20_lr0.0003_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h128_e20_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h128_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h128_e50_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h128_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h32_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h32_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h64_e20_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h64_e20_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h64_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h64_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpnu_noise_h64_e50_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h128_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h128_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h128_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h128_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h32_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h32_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h32_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h32_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h64_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h64_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h64_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_paysimc,nnpu_h64_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h128_e20_lr0.0003_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h128_e20_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h128_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h128_e50_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h128_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h32_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h32_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h64_e20_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h64_e20_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h64_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h64_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_h64_e50_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h128_e20_lr0.0003_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h128_e20_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h128_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h128_e50_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h128_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h32_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h32_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h64_e20_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h64_e20_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h64_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h64_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpnu_noise_h64_e50_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h128_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h128_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h128_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h128_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h32_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h32_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h32_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h32_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h64_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h64_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h64_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_hic,nnpu_h64_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h128_e20_lr0.0003_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h128_e20_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h128_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h128_e50_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h128_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h32_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h32_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h64_e20_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h64_e20_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h64_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h64_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_h64_e50_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h128_e20_lr0.0003_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h128_e20_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h128_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h128_e50_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h128_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h32_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h32_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h64_e20_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h64_e20_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h64_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h64_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpnu_noise_h64_e50_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h128_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h128_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h128_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h128_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h32_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h32_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h32_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h32_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h64_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h64_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h64_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_lic,nnpu_h64_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h128_e20_lr0.0003_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h128_e20_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h128_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h128_e50_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h128_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h32_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h32_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h64_e20_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h64_e20_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h64_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h64_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_h64_e50_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h128_e20_lr0.0003_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h128_e20_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h128_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h128_e50_lr0.0003_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h128_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h32_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h32_e50_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h64_e20_lr0.001_eta0.5,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h64_e20_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h64_e50_lr0.0003_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h64_e50_lr0.001_eta0.25,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpnu_noise_h64_e50_lr0.001_eta0.75,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h128_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h128_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h128_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h128_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h32_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h32_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h32_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h32_e50_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h64_e20_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h64_e20_lr0.001,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h64_e50_lr0.0003,3,100-102
+Study 2,Study 2: dev sensitivity of risk-estimator learners,dev4nn_elliptic,nnpu_h64_e50_lr0.001,3,100-102
+Study 2,Study 2: closed loop and factorial,s4_paysimc,cleared,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_paysimc,cleared_clr,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_paysimc,cleared_clr3,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_paysimc,nnpnu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_paysimc,nnpnu_noise,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_paysimc,nnpu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_paysimc,nnpu_oraclepi,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_paysimc,oracle_cleared,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_paysimc,pu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_paysimc,pu_clr,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_paysimc,pu_clr3,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_hic,cleared,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_hic,cleared_clr,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_hic,cleared_clr3,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_hic,nnpnu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_hic,nnpnu_noise,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_hic,nnpu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_hic,nnpu_oraclepi,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_hic,oracle_cleared,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_hic,pu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_hic,pu_clr,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_hic,pu_clr3,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_lic,cleared,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_lic,cleared_clr,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_lic,cleared_clr3,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_lic,nnpnu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_lic,nnpnu_noise,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_lic,nnpu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_lic,nnpu_oraclepi,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_lic,oracle_cleared,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_lic,pu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_lic,pu_clr,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_lic,pu_clr3,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_elliptic,cleared,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_elliptic,cleared_clr,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_elliptic,cleared_clr3,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_elliptic,nnpnu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_elliptic,nnpnu_noise,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_elliptic,nnpu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_elliptic,nnpu_oraclepi,5,20-24
+Study 2,Study 2: closed loop and factorial,s4_elliptic,oracle_cleared,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_elliptic,pu,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_elliptic,pu_clr,20,20-39
+Study 2,Study 2: closed loop and factorial,s4_elliptic,pu_clr3,5,20-24
+Study 2,Study 2: frozen-log replay,rp4_paysimc,cleared,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,nnpnu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,nnpnu_noise,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,nnpu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,pnuw25,10,20-29
+Study 2,Study 2: frozen-log replay,rp4_paysimc,pnuw50,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,pnuw75,10,20-29
+Study 2,Study 2: frozen-log replay,rp4_paysimc,pu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,rm,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,rmv,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,rn,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_paysimc,rnv,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,cleared,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,nnpnu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,nnpnu_noise,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,nnpu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,pnuw25,10,20-29
+Study 2,Study 2: frozen-log replay,rp4_hic,pnuw50,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,pnuw75,10,20-29
+Study 2,Study 2: frozen-log replay,rp4_hic,pu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,rm,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,rmv,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,rn,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_hic,rnv,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,cleared,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,nnpnu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,nnpnu_noise,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,nnpu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,pnuw25,10,20-29
+Study 2,Study 2: frozen-log replay,rp4_lic,pnuw50,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,pnuw75,10,20-29
+Study 2,Study 2: frozen-log replay,rp4_lic,pu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,rm,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,rmv,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,rn,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_lic,rnv,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,cleared,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,nnpnu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,nnpnu_noise,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,nnpu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,pnuw25,10,20-29
+Study 2,Study 2: frozen-log replay,rp4_elliptic,pnuw50,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,pnuw75,10,20-29
+Study 2,Study 2: frozen-log replay,rp4_elliptic,pu,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,rm,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,rmv,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,rn,20,20-39
+Study 2,Study 2: frozen-log replay,rp4_elliptic,rnv,20,20-39
+Study 2,Study 2: replay reuse check,rp4chk_hic,cleared,1,20-20
+Study 2,Study 2: replay reuse check,rp4chk_hic,rm,1,20-20
+Study 2,Study 2: replay reuse check,rp4chk_lic,cleared,1,20-20
+Study 2,Study 2: replay reuse check,rp4chk_lic,rm,1,20-20
+Study 2,Study 2: replay reuse check,rp4chk_elliptic,cleared,1,20-20
+Study 2,Study 2: replay reuse check,rp4chk_elliptic,rm,1,20-20
+Study 2,Study 2: beta x B grid,s4grid_paysimc,cleared_b0.1_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,cleared_b0.3_B100,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,cleared_b0.3_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,cleared_b0_B100,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,cleared_b0_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,pu_b0.1_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,pu_b0.3_B100,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,pu_b0.3_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,pu_b0_B100,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_paysimc,pu_b0_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,cleared_b0.1_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,cleared_b0.3_B100,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,cleared_b0.3_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,cleared_b0_B100,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,cleared_b0_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,pu_b0.1_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,pu_b0.3_B100,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,pu_b0.3_B50,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,pu_b0_B100,5,20-24
+Study 2,Study 2: beta x B grid,s4grid_hic,pu_b0_B50,5,20-24
+Study 2,Study 2: scenarios,s4scen_paysimc,cleared_bhet,5,20-24
+Study 2,Study 2: scenarios,s4scen_paysimc,cleared_work,5,20-24
+Study 2,Study 2: scenarios,s4scen_paysimc,cleared_work1,5,20-24
+Study 2,Study 2: scenarios,s4scen_paysimc,pu_bhet,5,20-24
+Study 2,Study 2: scenarios,s4scen_paysimc,pu_work,5,20-24
+Study 2,Study 2: scenarios,s4scen_paysimc,pu_work1,5,20-24
+Study 2,Study 2: scenarios,s4scen_hic,cleared_bhet,5,20-24
+Study 2,Study 2: scenarios,s4scen_hic,cleared_work,5,20-24
+Study 2,Study 2: scenarios,s4scen_hic,cleared_work1,5,20-24
+Study 2,Study 2: scenarios,s4scen_hic,pu_bhet,5,20-24
+Study 2,Study 2: scenarios,s4scen_hic,pu_work,5,20-24
+Study 2,Study 2: scenarios,s4scen_hic,pu_work1,5,20-24
+Study 2,Study 2: scenarios,s4scen_lic,cleared_bhet,5,20-24
+Study 2,Study 2: scenarios,s4scen_lic,cleared_work,5,20-24
+Study 2,Study 2: scenarios,s4scen_lic,cleared_work1,5,20-24
+Study 2,Study 2: scenarios,s4scen_lic,pu_bhet,5,20-24
+Study 2,Study 2: scenarios,s4scen_lic,pu_work,5,20-24
+Study 2,Study 2: scenarios,s4scen_lic,pu_work1,5,20-24
+Study 2,Study 2: scenarios,s4scen_elliptic,cleared_bhet,5,20-24
+Study 2,Study 2: scenarios,s4scen_elliptic,cleared_work,5,20-24
+Study 2,Study 2: scenarios,s4scen_elliptic,cleared_work1,5,20-24
+Study 2,Study 2: scenarios,s4scen_elliptic,pu_bhet,5,20-24
+Study 2,Study 2: scenarios,s4scen_elliptic,pu_work,5,20-24
+Study 2,Study 2: scenarios,s4scen_elliptic,pu_work1,5,20-24
+Study 2,Study 2: exchange-rate isolation,s4fx_hicfx11,cleared,10,20-29
+Study 2,Study 2: exchange-rate isolation,s4fx_hicfx11,pu,10,20-29
+Study 2,Study 2: full 18-day horizon (HI-Small),s4fx_hicfull,cleared,10,20-29
+Study 2,Study 2: full 18-day horizon (HI-Small),s4fx_hicfull,pu,10,20-29
